@@ -205,7 +205,7 @@ const box = (root, value) => root.querySelector(`input[value="${value}"]`);
 const QUICK_FILTERS = [
   { key: "euclid_wide", label: "Euclid Wide", get: () => box(els.footprintChecks, "euclid_wide").checked,
     set: (on) => { box(els.footprintChecks, "euclid_wide").checked = on; } },
-  { key: "euclid_dr1", label: "Euclid DR1", title: "Approximate, from the reference-survey footprint",
+  { key: "euclid_dr1", label: "Euclid DR1", title: "Approximate; the MER tile list is authoritative",
     get: () => box(els.footprintChecks, "euclid_dr1").checked, set: (on) => { box(els.footprintChecks, "euclid_dr1").checked = on; } },
   { key: "euclid_q1", label: "Euclid Q1", get: () => box(els.footprintChecks, "euclid_q1").checked,
     set: (on) => { box(els.footprintChecks, "euclid_q1").checked = on; } },
@@ -1410,7 +1410,7 @@ function renderDetails(row) {
     ["Detected by", famBadges(row, true) || "–",
       `${[...row._groups].filter((g) => !isPropertyGroup(g)).join(", ")} · ${row.n_surveys ?? "–"} independent surveys, ${row.n_catalogs ?? "–"} entries (Measurements tab)`],
     ["Inside footprint of", Object.values(FOOTPRINTS).filter((fp) => fp.test(row)).map((fp) => esc(fp.label)).join(" · ") || "–",
-      "Euclid flags from the reference-survey footprint; others approximate"],
+      "Euclid flags are approximate (the MER tile list is authoritative); other footprints use simple rules"],
     ["Diffuse radio", radioDetail(row), row.radio_catalogs ? "each classification links to its paper; see also the table below" : "not covered by the radio compilations"]
   ];
   els.detailFacts.innerHTML = facts.map(([label, value, sub, title]) => `
