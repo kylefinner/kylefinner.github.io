@@ -535,14 +535,22 @@ function bindEvents() {
     if (row && !els.panelsWrap.hidden) renderPanels(row);
   });
   els.panelsGrid.addEventListener("click", (event) => {
+    // panel titles show that image in the main viewer: static cutouts (DESI, VLASS) in Image mode,
+    // HiPS surveys in Interactive mode
+    const cut = event.target.closest("[data-layer]");
     const btn = event.target.closest("[data-survey]");
-    if (!btn) return;
-    els.surveySelect.value = btn.dataset.survey;
-    state.surveyChosen = true;
-    state.viewMode = "aladin";
+    if (!cut && !btn) return;
+    if (cut) {
+      els.staticLayerSelect.value = cut.dataset.layer;
+      state.viewMode = "static";
+    } else {
+      els.surveySelect.value = btn.dataset.survey;
+      state.surveyChosen = true;
+      state.viewMode = "aladin";
+    }
     const current = state.byId.get(state.selectedId);
     if (current) renderViewer(current);
-    els.aladinContainer.scrollIntoView({ behavior: "smooth", block: "center" });
+    (cut ? els.staticView : els.aladinContainer).scrollIntoView({ behavior: "smooth", block: "center" });
   });
   els.searchInput.addEventListener("input", updateSearchFeedback);
   let typeTimer = null;
@@ -1667,7 +1675,8 @@ function renderPanels(row) {
     const src = `https://www.legacysurvey.org/viewer/jpeg-cutout?ra=${row.ra.toFixed(5)}&dec=${row.dec.toFixed(5)}&layer=${c.layer}&pixscale=${pixscale.toFixed(3)}&size=${size}`;
     const link = `https://www.legacysurvey.org/viewer?ra=${row.ra.toFixed(5)}&dec=${row.dec.toFixed(5)}&layer=${c.layer}&zoom=14`;
     return `<figure class="mw-panel">
-      <figcaption><a class="mw-title" href="${esc(link)}" target="_blank" rel="noopener">${esc(c.title)} ↗</a>
+      <figcaption><button type="button" class="mw-title" data-layer="${esc(c.layer)}" title="Show in the main viewer">${esc(c.title)}</button>
+        <a class="mw-ext" href="${esc(link)}" target="_blank" rel="noopener" title="Open at legacysurvey.org">↗</a>
         <span class="mw-band">${esc(c.kind)} · ${esc(c.band)}</span></figcaption>
       <div class="mw-view"><img src="${esc(src)}" alt="${esc(c.title)} cutout of ${esc(row.name)}" loading="lazy"
         onerror="this.parentElement.classList.add('mw-missing')">${overlaySvg}</div>

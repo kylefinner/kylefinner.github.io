@@ -1095,7 +1095,25 @@ tbody tr.is-selected td.sticky-name {
 
 .mw-panel figcaption {
   display: grid;
-  gap: 1px;
+  grid-template-columns: 1fr auto;
+  gap: 1px 8px;
+  align-items: start;
+}
+
+.mw-band {
+  grid-column: 1 / -1;
+}
+
+/* small external link beside a static-cutout panel title */
+.mw-ext {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.mw-ext:hover {
+  color: var(--accent-strong);
 }
 
 .mw-title {
