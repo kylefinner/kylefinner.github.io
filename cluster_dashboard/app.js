@@ -160,29 +160,36 @@ function loadAladin(timeoutMs = 15000) {
 }
 
 const hipsProbe = {};
-// First mirror whose /properties answers OK. A definite HTTP error (e.g. 404) rules a mirror
-// out; a network/TLS hiccup does not - such a mirror is still tried if nothing answered OK.
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+// One GET of /properties with a timeout: resolves with the url, rejects on an HTTP error or no answer.
+async function probeHips(url, timeoutMs = 7000) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const res = await fetch(`${url}/properties`, { signal: ctrl.signal, cache: "force-cache" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return url;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// All mirrors of a survey are probed at once and the first to answer OK is used, so one slow origin
+// server (eROSITA at MPE, LoTSS at ASTRON) never holds a panel up for its full timeout. The
+// preferred mirror gets a short head start. If nothing answers OK, a mirror that merely timed out
+// (rather than returning an HTTP error) is still handed to Aladin as a last resort.
+const MIRROR_GRACE_MS = 1500;
 function resolveHips(survey) {
   if (!hipsProbe[survey.key]) {
-    hipsProbe[survey.key] = (async () => {
-      let maybe = null;
-      for (const url of survey.urls) {
-        for (let attempt = 0; attempt < 2; attempt += 1) {
-          const ctrl = new AbortController();
-          const timer = setTimeout(() => ctrl.abort(), 7000);
-          try {
-            const res = await fetch(`${url}/properties`, { signal: ctrl.signal, cache: "force-cache" });
-            if (res.ok) return url;
-            break; // HTTP error: this mirror is down
-          } catch (error) {
-            maybe = maybe || url;
-          } finally {
-            clearTimeout(timer);
-          }
-        }
-      }
-      return maybe;
-    })();
+    const probes = survey.urls.map((url) => probeHips(url));
+    const primarySettled = probes[0].then(() => undefined, () => undefined);
+    hipsProbe[survey.key] = Promise.any(probes.map((p, i) => (i === 0 ? p : p.then(async (ok) => {
+      await Promise.race([sleep(MIRROR_GRACE_MS), primarySettled]);
+      return ok;
+    })))).catch((err) => {
+      const i = (err.errors || []).findIndex((e) => e && e.name === "AbortError");
+      return i >= 0 ? survey.urls[i] : null;
+    });
   }
   return hipsProbe[survey.key];
 }
