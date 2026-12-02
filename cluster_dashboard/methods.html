@@ -11,7 +11,7 @@
   <script>
     try { var t = localStorage.getItem("ce-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
-  <link rel="stylesheet" href="./styles.css?v=202611280709">
+  <link rel="stylesheet" href="./styles.css?v=202612020930">
 </head>
 <body>
   <header class="topbar">
@@ -94,7 +94,7 @@
       <section id="footprints">
         <h2>Survey footprints</h2>
         <ul class="about-list">
-          <li><strong>Euclid Wide</strong> and <strong>Euclid DR1</strong> flags are approximate: they indicate whether a position lies within the area of the Euclid Wide Survey, and whether it is expected to be covered by DR1. The MER tile list is authoritative. Only yes/no flags are published.</li>
+          <li><strong>Euclid Wide</strong>, <strong>Euclid DR1</strong> and the <strong>Euclid observation date</strong> come from the time-tagged footprint of the Euclid Wide Survey in the Euclid Reference Survey Definition 2026b (RSD 2026b). Each cluster position is looked up in that map; the date shown is the scheduled observation date, and a date in the past means the observation was scheduled then, not that the data have been confirmed. A cluster is flagged DR1 when its date falls before the DR1 cut-off used here (2025-05-21). Both flags are approximate: the MER tile list is authoritative.</li>
           <li><strong>Euclid Q1</strong>: the three Q1 fields (EDF-N, EDF-S, EDF-F).</li>
           <li><strong>DESI Legacy Surveys</strong>: |b| &gt; 20°, Dec &gt; −65°, excluding the northern Galactic cap above Dec +34° in the south Galactic hemisphere. <strong>Pan-STARRS</strong>: Dec &gt; −30°. <strong>eROSITA-DE DR1</strong>: Galactic l &gt; 180°. These are simple rules, not exact coverage maps.</li>
         </ul>

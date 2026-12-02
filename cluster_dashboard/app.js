@@ -195,6 +195,12 @@ function resolveHips(survey) {
 }
 
 let surveysProbed = false;
+const TODAY_ISO = new Date().toISOString().slice(0, 10);
+// Scheduled Euclid observation date (Euclid Reference Survey Definition 2026b) and whether that date has passed
+function euclidObsCell(row) {
+  if (!row.euclid_obs) return "–";
+  return `${esc(row.euclid_obs)} <span class="muted">${row.euclid_obs <= TODAY_ISO ? "scheduled, date passed" : "planned"}</span>`;
+}
 const FOOTPRINTS = {
   euclid_wide: { label: "Euclid Wide", test: (r) => !!r.euclid_wide },
   euclid_dr1: { label: "Euclid DR1 (approx.)", test: (r) => !!r.euclid_dr1 },
@@ -212,7 +218,7 @@ const box = (root, value) => root.querySelector(`input[value="${value}"]`);
 const QUICK_FILTERS = [
   { key: "euclid_wide", label: "Euclid Wide", get: () => box(els.footprintChecks, "euclid_wide").checked,
     set: (on) => { box(els.footprintChecks, "euclid_wide").checked = on; } },
-  { key: "euclid_dr1", label: "Euclid DR1", title: "Approximate; the MER tile list is authoritative",
+  { key: "euclid_dr1", label: "Euclid DR1", title: "Scheduled before the DR1 cut-off in the Euclid Reference Survey Definition 2026b; approximate, the MER tile list is authoritative",
     get: () => box(els.footprintChecks, "euclid_dr1").checked, set: (on) => { box(els.footprintChecks, "euclid_dr1").checked = on; } },
   { key: "euclid_q1", label: "Euclid Q1", get: () => box(els.footprintChecks, "euclid_q1").checked,
     set: (on) => { box(els.footprintChecks, "euclid_q1").checked = on; } },
@@ -1248,6 +1254,7 @@ const TABLE_COLUMNS = [
   { key: "radio_summary", label: "Radio", title: "Diffuse radio emission (H halo, R relic, MH mini-halo, Ph phoenix; ? = candidate)",
     sortValue: (r) => ({ both: 4, halo: 3, relic: 2, other: 1 })[radioClass(r)] || 0, cell: (r) => radioBadges(r) },
   { key: "n_surveys", label: "Surveys", num: true, title: "Number of independent surveys", cell: (r) => esc(r.n_surveys ?? "–") },
+  { key: "euclid_obs", label: "Euclid obs.", title: "Scheduled Euclid observation date (Euclid Reference Survey Definition 2026b)", cell: (r) => esc(r.euclid_obs || "–") },
   { key: "_flags", label: "Flags", sortValue: (r) => (r.z_conflict ? 2 : 0) + (r.close_pair ? 1 : 0), cell: (r) => flagCell(r) }
 ];
 
@@ -1425,7 +1432,9 @@ function renderDetails(row) {
     ["Detected by", famBadges(row, true) || "–",
       `${[...row._groups].filter((g) => !isPropertyGroup(g)).join(", ")} · ${row.n_surveys ?? "–"} independent surveys, ${row.n_catalogs ?? "–"} entries (Measurements tab)`],
     ["Inside footprint of", Object.values(FOOTPRINTS).filter((fp) => fp.test(row)).map((fp) => esc(fp.label)).join(" · ") || "–",
-      "Euclid flags are approximate (the MER tile list is authoritative); other footprints use simple rules"],
+      "Euclid flags from the Euclid Reference Survey Definition 2026b (approximate; the MER tile list is authoritative); other footprints use simple rules"],
+    ...(row.euclid_obs ? [["Euclid observation", euclidObsCell(row),
+      `${row.euclid_dr1 ? "within DR1" : "after DR1"} · scheduled date in the Euclid Reference Survey Definition 2026b`]] : []),
     ["Diffuse radio", radioDetail(row), row.radio_catalogs ? "each classification links to its paper; see also the table below" : "not covered by the radio compilations"]
   ];
   els.detailFacts.innerHTML = facts.map(([label, value, sub, title]) => `
@@ -1848,9 +1857,9 @@ function downloadCsv() {
 }
 
 function downloadTargets() {
-  const header = "name,ra_hms,dec_dms,ra_deg,dec_deg,z,z_type,m500_1e14,m500_source";
+  const header = "name,ra_hms,dec_dms,ra_deg,dec_deg,z,z_type,m500_1e14,m500_source,euclid_obs_date";
   const lines = state.filtered.map((r) => [r.name, raToHms(r.ra), decToDms(r.dec), fix(r.ra, 5), fix(r.dec, 5),
-    Number.isFinite(r.z) ? fix(r.z, 4) : "", r.z_type || "", Number.isFinite(r._m) ? fix(r._m, 3) : "", r._ms ? catLabel(r._ms) : ""]
+    Number.isFinite(r.z) ? fix(r.z, 4) : "", r.z_type || "", Number.isFinite(r._m) ? fix(r._m, 3) : "", r._ms ? catLabel(r._ms) : "", r.euclid_obs || ""]
     .map(csvCell).join(","));
   saveText([header, ...lines].join("\n"), "cluster_targets.csv", "text/csv");
 }
