@@ -224,10 +224,14 @@ def cmd_upload(args):
     STATE_FILE.write_text(json.dumps({"base": base, "deposition_id": deposition_id}, indent=2) + "\n")
 
     bucket = dep["links"]["bucket"]
-    existing = {
-        f["filename"]: f["checksum"]
-        for f in api(session, "GET", f"{base}/api/deposit/depositions/{deposition_id}/files")
-    }
+
+    def bucket_checksums():
+        # The bucket listing is current; the deposition's /files listing can lag behind uploads.
+        contents = api(session, "GET", bucket).get("contents", [])
+        return {c["key"]: c.get("checksum", "").removeprefix("md5:") for c in contents}
+
+    existing = bucket_checksums()
+    failed = []
 
     for i, name in enumerate(to_upload, 1):
         path = FILES_DIR / name
@@ -237,11 +241,27 @@ def cmd_upload(args):
             continue
         size_mb = path.stat().st_size / 1e6
         print(f"[{i}/{len(to_upload)}] {name} ({size_mb:.1f} MB)...", flush=True)
-        with open(path, "rb") as f:
-            result = api(session, "PUT", f"{bucket}/{name}", data=f, timeout=1800)
-        remote_md5 = result.get("checksum", "").removeprefix("md5:")
+        try:
+            with open(path, "rb") as f:
+                r = session.put(f"{bucket}/{name}", data=f, timeout=1800)
+            error = None if r.ok else f"HTTP {r.status_code}"
+            remote_md5 = r.json().get("checksum", "").removeprefix("md5:") if r.ok else None
+        except requests.RequestException as e:
+            error, remote_md5 = type(e).__name__, None
+        if error:
+            # A gateway timeout can arrive after Zenodo has stored the file, so check.
+            remote_md5 = bucket_checksums().get(name)
+            if remote_md5 != local_md5:
+                print(f"    failed ({error}); will retry on the next run")
+                failed.append(name)
+                continue
         if remote_md5 != local_md5:
             sys.exit(f"Checksum mismatch for {name}: local {local_md5}, Zenodo {remote_md5}")
+
+    if failed:
+        print(f"\n{len(failed)} file(s) didn't upload: {', '.join(failed)}")
+        print("Run `python3 scripts/mc2_zenodo.py upload` again to retry them (finished files are skipped).")
+        sys.exit(1)
 
     dep = api(
         session,

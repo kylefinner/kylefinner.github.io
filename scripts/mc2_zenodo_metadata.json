@@ -6,7 +6,7 @@
     {
       "name": "Finner, Kyle",
       "affiliation": "IPAC, California Institute of Technology",
-      "orcid": ""
+      "orcid": "0000-0002-4462-0709"
     }
   ],
   "description": "<p>Optical colour images of merging galaxy clusters from the Merging Cluster Collaboration (MC2) weak-lensing program, with a WCS header for each image.</p><p>Each cluster has two files:</p><ul><li><code>&lt;cluster&gt;_color.jpg</code>: colour image</li><li><code>&lt;cluster&gt;.head</code>: FITS header text giving the WCS (RA---TAN / DEC--TAN, ICRS) for the JPG's pixel grid</li></ul><p>The images can be browsed at <a href=\"https://kylefinner.github.io/mc2_viewer.html\">kylefinner.github.io/mc2_viewer.html</a>.</p>",

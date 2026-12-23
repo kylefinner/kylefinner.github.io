@@ -30,7 +30,10 @@ python3 scripts/mc2_zenodo.py upload             # creates a DRAFT and uploads (
 ```
 
 `upload` refuses to run if a `.head` doesn't describe the same pixel size as its
-JPG. If an upload is interrupted, run it again: it resumes the same draft
+JPG. For a stronger check, `python3 scripts/check_mc2_wcs.py` matches stars in
+each JPG against Gaia DR3 through its header; every cluster should report `OK`
+(scale 1, offset within a few pixels). It's how the Abell 746 header was found to
+belong to an 8000 px image whose central 5000 px crop is the JPG, and fixed. If an upload is interrupted, run it again: it resumes the same draft
 (saved in `scripts/mc2_zenodo_state.json`) and skips files whose checksums
 already match.
 

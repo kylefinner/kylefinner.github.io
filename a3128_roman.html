@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abell 3128 with Roman | Kyle Finner</title>
+  <meta name="description" content="Zoom into the Roman Space Telescope image of the galaxy cluster Abell 3128 and switch the weak-lensing mass map on and off.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305080f'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23f2c879'/%3E%3Cpath d='M6 21a11 11 0 0 1 20 0' fill='none' stroke='%238fd0ff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
+  <style>
+    html, body { height: 100%; overflow: hidden; background: #000; }
+    #viewer { position: fixed; inset: 0; background: #000; }
+
+    /* Contours: an SVG that always fills the screen; its viewBox follows the view. */
+    #contours { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+
+    .osd-label {
+      font: 500 0.82rem/1.2 var(--sans);
+      white-space: nowrap;
+      pointer-events: none;
+      text-shadow: 0 0 3px #000, 0 0 3px #000, 0 0 6px #000;
+    }
+    body.no-labels .osd-label, body.labels-crowded .osd-label { display: none !important; }
+
+    .panel {
+      position: fixed;
+      z-index: 5;
+      background: rgba(5, 8, 15, 0.82);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    #bar { top: 12px; left: 12px; right: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 14px; }
+    #bar .back { color: var(--muted); text-decoration: none; font-size: 0.9rem; white-space: nowrap; }
+    #bar .back:hover { color: var(--text); }
+    #bar h1 { font-size: 1.2rem; margin-right: auto; }
+    #bar .chips { flex-wrap: wrap; }
+    .chip { display: inline-flex; align-items: center; gap: 7px; padding: 6px 13px; font-size: 0.86rem; }
+    .chip .swatch { width: 10px; height: 10px; border-radius: 50%; background: linear-gradient(90deg, #4da6ff 0 33%, #3df07a 33% 66%, #ff4d4d 66%); }
+    .chip[aria-pressed="true"] .swatch { outline: 1px solid var(--bg); }
+
+    #legend { left: 12px; bottom: 12px; padding: 10px 14px; font-size: 0.82rem; color: var(--muted); display: flex; align-items: flex-end; gap: 16px; }
+    #legend .keys { display: grid; gap: 2px; }
+    #legend .keys span::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--c); margin-right: 7px; }
+    #scale { display: grid; gap: 3px; min-width: 60px; }
+    #scaleBar { height: 2px; background: var(--text); }
+    #scaleText { color: var(--text); white-space: nowrap; }
+    #compass { width: 66px; height: 66px; flex: none; }
+
+    #readout { right: 12px; bottom: 12px; padding: 8px 12px; font: 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text); display: flex; align-items: center; gap: 12px; }
+    #readout .zoom button { background: none; border: 1px solid var(--line-strong); border-radius: 8px; color: var(--text); width: 30px; height: 30px; font-size: 1rem; cursor: pointer; }
+    #readout .zoom button:hover { border-color: var(--text); }
+    #coords:empty { display: none; }
+
+    @media (max-width: 640px) {
+      #bar { top: 8px; left: 8px; right: 8px; padding: 8px 10px; }
+      #bar h1 { font-size: 1.05rem; }
+      .chip { padding: 5px 11px; }
+      #legend { left: 8px; bottom: 8px; padding: 8px 10px; gap: 12px; }
+      #legend .keys { display: none; }
+      #readout { right: 8px; bottom: 8px; }
+      #coords { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div id="viewer"></div>
+  <svg id="contours" preserveAspectRatio="none" fill="none" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"></svg>
+
+  <header id="bar" class="panel">
+    <a class="back" href="index.html#roman">&larr; Kyle Finner</a>
+    <h1>Abell 3128 with Roman</h1>
+    <div class="chips" role="group" aria-label="Layers">
+      <button class="chip" type="button" id="toggleContours" aria-pressed="true"><span class="swatch"></span>Mass contours</button>
+      <button class="chip" type="button" id="toggleGlow" aria-pressed="false">Mass glow</button>
+      <button class="chip" type="button" id="toggleLabels" aria-pressed="true">Labels</button>
+    </div>
+  </header>
+
+  <aside id="legend" class="panel">
+    <svg id="compass" viewBox="-30 -30 60 60" aria-label="Compass: north is to the right, east is up"></svg>
+    <div id="scale"><div id="scaleText"></div><div id="scaleBar"></div></div>
+    <div class="keys" aria-label="Weak-lensing mass by redshift">
+      <span style="--c:#4da6ff">z = 0.06</span>
+      <span style="--c:#3df07a">z &asymp; 0.44</span>
+      <span style="--c:#ff4d4d">z &asymp; 0.6&ndash;0.8</span>
+    </div>
+  </aside>
+
+  <aside id="readout" class="panel">
+    <span id="coords"></span>
+    <span class="zoom">
+      <button type="button" id="zoomOut" aria-label="Zoom out">&minus;</button>
+      <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+      <button type="button" id="zoomHome" aria-label="Fit the whole image">&#8690;</button>
+    </span>
+  </aside>
+
+  <script>
+  (function () {
+    const BASE = "assets/roman/a3128/";
+    const $ = (id) => document.getElementById(id);
+    const getJson = (url) => fetch(url).then((r) => r.json());
+    const getText = (url) => fetch(url).then((r) => r.text());
+
+    const viewer = OpenSeadragon({
+      id: "viewer",
+      tileSources: "roman_tiles/a3128.dzi",
+      showNavigationControl: false,
+      showNavigator: false,
+      visibilityRatio: 0.6,
+      minZoomImageRatio: 0.8,
+      maxZoomPixelRatio: 2,
+      animationTime: 0.8,
+      gestureSettingsMouse: { clickToZoom: false }
+    });
+
+    const contours = $("contours");
+    let grid = { width: 3833, height: 2573 };   // the 0.88 arcsec grid the overlays are drawn on
+    let meta = null;                             // sizes + WCS
+    let glow = null;                             // the mass-glow image layer
+    const svgSets = {};                          // contour paths: "light" (over the glow) and "all"
+    const state = { contours: true, glow: false, labels: true };
+
+    /* Contours: keep the SVG's viewBox equal to the visible part of the image. */
+    function syncContours() {
+      const b = viewer.viewport.getBounds(true);  // in units of the image width
+      contours.setAttribute("viewBox", [b.x, b.y, b.width, b.height].map((v) => v * grid.width).join(" "));
+    }
+
+    function applyLayers() {
+      contours.style.display = state.contours ? "" : "none";   // (the hidden property does nothing on an SVG element)
+      // light tints over the glow (as in the paper figure), full colours on the plain image
+      const set = state.glow ? svgSets.light : svgSets.all;
+      if (set && contours.dataset.set !== (state.glow ? "light" : "all")) {
+        contours.innerHTML = set;
+        contours.dataset.set = state.glow ? "light" : "all";
+      }
+      if (glow) glow.setOpacity(state.glow ? 1 : 0);
+      document.body.classList.toggle("no-labels", !state.labels);
+      $("toggleContours").setAttribute("aria-pressed", state.contours);
+      $("toggleGlow").setAttribute("aria-pressed", state.glow);
+      $("toggleLabels").setAttribute("aria-pressed", state.labels);
+    }
+    [["toggleContours", "contours"], ["toggleGlow", "glow"], ["toggleLabels", "labels"]].forEach(([id, key]) =>
+      $(id).addEventListener("click", () => {
+        state[key] = !state[key];
+        applyLayers();
+      })
+    );
+
+    /* Scale bar: the image is native.width * 0.055 arcsec across. */
+    const NICE = [1, 2, 5, 10, 20, 30, 60, 120, 300, 600, 1200];   // arcsec
+    function syncScale() {
+      if (!meta) return;
+      const arcsecAcross = meta.native.width * meta.native.arcsec_per_pixel * viewer.viewport.getBounds(true).width;
+      const perPixel = arcsecAcross / viewer.container.clientWidth;
+      const len = NICE.filter((a) => a / perPixel <= 150).pop() || NICE[0];
+      const kpc = len * (695.5 / 600);            // 10 arcmin = 0.6955 Mpc at z = 0.06
+      $("scaleBar").style.width = len / perPixel + "px";
+      const angle = len >= 60 ? len / 60 + "′" : len + "″";
+      const size = kpc >= 1000 ? (kpc / 1000).toFixed(1) + " Mpc" : (kpc >= 100 ? Math.round(kpc / 10) * 10 : Math.round(kpc)) + " kpc";
+      $("scaleText").textContent = `${angle} = ${size} at z = 0.06`;
+      // the labels overlap when the whole image is squeezed onto a small screen
+      const imageOnScreen = viewer.container.clientWidth / viewer.viewport.getBounds(true).width;
+      document.body.classList.toggle("labels-crowded", imageOnScreen < 760);
+    }
+
+    /* Sky position under the pointer (TAN projection from the image's WCS). */
+    function skyAt(vx, vy) {
+      const w = meta.wcs, d2r = Math.PI / 180;
+      const x = vx * meta.native.width + 0.5;                     // FITS pixel, 1-based
+      const y = meta.native.height - vy * meta.native.width + 0.5; // FITS rows count from the bottom
+      const u = x - w.CRPIX1, v = y - w.CRPIX2;
+      const xi = w.CDELT1 * (w.PC1_1 * u + w.PC1_2 * v) * d2r;
+      const eta = w.CDELT2 * (w.PC2_1 * u + w.PC2_2 * v) * d2r;
+      const ra0 = w.CRVAL1 * d2r, dec0 = w.CRVAL2 * d2r;
+      const den = Math.cos(dec0) - eta * Math.sin(dec0);
+      const ra = ra0 + Math.atan2(xi, den);
+      const dec = Math.atan2(Math.sin(dec0) + eta * Math.cos(dec0), Math.hypot(xi, den));
+      return [((ra / d2r) % 360 + 360) % 360, dec / d2r];
+    }
+    window.a3128SkyAt = (vx, vy) => skyAt(vx, vy);   // exposed for checking against the label positions
+
+    new OpenSeadragon.MouseTracker({
+      element: viewer.container,
+      moveHandler: (e) => {
+        if (!meta) return;
+        const p = viewer.viewport.pointFromPixel(e.position, true);
+        const inside = p.x >= 0 && p.x <= 1 && p.y >= 0 && p.y <= meta.native.height / meta.native.width;
+        $("coords").textContent = inside
+          ? (([ra, dec]) => `RA ${ra.toFixed(5)}  Dec ${dec.toFixed(5)}`)(skyAt(p.x, p.y))
+          : "";
+      },
+      leaveHandler: () => ($("coords").textContent = "")
+    });
+
+    // Zoom buttons (OpenSeadragon only binds custom buttons when its own toolbar is shown).
+    const zoomBy = (factor) => {
+      viewer.viewport.zoomBy(factor);
+      viewer.viewport.applyConstraints();
+    };
+    $("zoomIn").addEventListener("click", () => zoomBy(1.6));
+    $("zoomOut").addEventListener("click", () => zoomBy(1 / 1.6));
+    $("zoomHome").addEventListener("click", () => viewer.viewport.goHome());
+
+    viewer.addHandler("update-viewport", () => {
+      syncContours();
+      syncScale();
+    });
+
+    viewer.addHandler("open", () => {
+      // mass glow: screen-blended over the colour image, exactly as in the paper figure
+      viewer.addTiledImage({
+        tileSource: { type: "image", url: BASE + "overlay_glow_screen.png" },
+        x: 0, y: 0, width: 1,
+        opacity: 0,
+        compositeOperation: "screen",
+        success: (e) => {
+          glow = e.item;
+          applyLayers();
+        }
+      });
+
+      Promise.all([
+        getJson(BASE + "viewer.json"),
+        getJson(BASE + "labels.json"),
+        getText(BASE + "contours_light.svg"),
+        getText(BASE + "contours_all_levels.svg")
+      ]).then(([viewerMeta, labels, light, all]) => {
+        meta = viewerMeta;
+        grid = labels.grid;
+        const inner = (svg) => svg.replace(/^[\s\S]*?<svg[^>]*>/, "").replace(/<\/svg>\s*$/, "");
+        svgSets.light = inner(light);
+        svgSets.all = inner(all);
+
+        const place = { left: OpenSeadragon.Placement.LEFT, right: OpenSeadragon.Placement.RIGHT, center: OpenSeadragon.Placement.CENTER };
+        labels.labels.forEach((l) => {
+          const el = document.createElement("div");
+          el.className = "osd-label";
+          el.textContent = l.text;
+          el.style.color = l.color;
+          viewer.addOverlay({ element: el, location: new OpenSeadragon.Point(l.label_fx, l.label_fy), placement: place[l.align] || place.center, checkResize: false });
+        });
+
+        // compass from the image's north and east directions (x right, y down)
+        const arrow = ([dx, dy], name) => {
+          const L = 20;
+          return `<line x1="0" y1="0" x2="${dx * L}" y2="${dy * L}" stroke="#eef2f8" stroke-width="1.6" stroke-linecap="round"/>
+                  <text x="${dx * (L + 7)}" y="${dy * (L + 7)}" fill="#eef2f8" font-size="11" font-family="Inter, sans-serif" text-anchor="middle" dominant-baseline="middle">${name}</text>`;
+        };
+        $("compass").innerHTML = arrow(labels.north_xy, "N") + arrow(labels.east_xy, "E");
+
+        applyLayers();
+        syncContours();
+        syncScale();
+      });
+    });
+  })();
+  </script>
+</body>
+</html>

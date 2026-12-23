@@ -1,0 +1,210 @@
+{
+ "grid": {
+  "width": 3833,
+  "height": 2573,
+  "arcsec_per_pixel": 0.8799999999999839
+ },
+ "fullres": {
+  "width": 61328,
+  "height": 41168,
+  "arcsec_per_pixel": 0.054999999999998994
+ },
+ "pa_x_deg": 15.064,
+ "north_xy": [
+  0.9656361201019188,
+  0.259897832916153
+ ],
+ "east_xy": [
+  0.259897832916153,
+  -0.9656361201019188
+ ],
+ "layers": [
+  {
+   "name": "near",
+   "color": "#4da6ff",
+   "label": "z=0.06"
+  },
+  {
+   "name": "middle",
+   "color": "#3df07a",
+   "label": "z≈0.44"
+  },
+  {
+   "name": "far",
+   "color": "#ff4d4d",
+   "label": "z≈0.6–0.8"
+  }
+ ],
+ "scale_bar": {
+  "arcmin": 10,
+  "mpc_at_z006": 0.695532103108595
+ },
+ "note": "x, y are pixels of the 0.88 arcsec grid measured from the top-left corner (y down), as in the JPEGs, PNGs and SVGs. fx, fy are the same divided by the image width (OpenSeadragon viewport units). north_xy and east_xy are unit vectors in these axes.",
+ "labels": [
+  {
+   "text": "A3128 (z = 0.06)",
+   "color": "#4da6ff",
+   "ra": 52.460747,
+   "dec": -52.579377,
+   "align": "center",
+   "peak_x": 1798.9,
+   "peak_y": 1781.3,
+   "label_x": 1798.9,
+   "label_y": 2135.8,
+   "peak_fx": 0.4693125283394082,
+   "peak_fy": 0.4647266859988396,
+   "label_fx": 0.4693125283394082,
+   "label_fy": 0.557224847894342
+  },
+  {
+   "text": "ACT0330.9 (z = 0.44)",
+   "color": "#3df07a",
+   "ra": 52.737325,
+   "dec": -52.470283,
+   "align": "center",
+   "peak_x": 2419.5,
+   "peak_y": 1244.4,
+   "label_x": 2419.5,
+   "label_y": 964.9,
+   "peak_fx": 0.6312185197270926,
+   "peak_fy": 0.3246555681145191,
+   "label_fx": 0.6312185197270926,
+   "label_fy": 0.2517243250815268
+  },
+  {
+   "text": "WH0330.6 (z = 0.45)",
+   "color": "#3df07a",
+   "ra": 52.648948,
+   "dec": -52.769139,
+   "align": "left",
+   "peak_x": 1183.7,
+   "peak_y": 1115.9,
+   "label_x": 1006.4,
+   "label_y": 1327.3,
+   "peak_fx": 0.3088108360370419,
+   "peak_fy": 0.29113936909516636,
+   "label_fx": 0.26256175508929064,
+   "label_fy": 0.34628250407133127
+  },
+  {
+   "text": "J0332.3 (z ≈ 0.45)",
+   "color": "#3df07a",
+   "ra": 53.1003,
+   "dec": -52.2935,
+   "align": "center",
+   "peak_x": 3363.8,
+   "peak_y": 571.1,
+   "label_x": 3343.4,
+   "label_y": 421.1,
+   "peak_fx": 0.877599801215129,
+   "peak_fy": 0.1490057201043456,
+   "label_fx": 0.8722633687980808,
+   "label_fy": 0.10987188237932531
+  },
+  {
+   "text": "WH0331.0 (z = 0.45)",
+   "color": "#3df07a",
+   "ra": 52.7487,
+   "dec": -52.7719,
+   "align": "center",
+   "peak_x": 1241.3,
+   "peak_y": 875.5,
+   "label_x": 1179.9,
+   "label_y": 575.5,
+   "peak_fx": 0.32384586025430967,
+   "peak_fy": 0.22842113312583298,
+   "label_fx": 0.30783656300316503,
+   "label_fy": 0.1501534576757924
+  },
+  {
+   "text": "ACT0330.3 (z = 0.58)",
+   "color": "#ff4d4d",
+   "ra": 52.617522,
+   "dec": -52.827445,
+   "align": "right",
+   "peak_x": 932.9,
+   "peak_y": 1124.2,
+   "label_x": 810.2,
+   "label_y": 1236.7,
+   "peak_fx": 0.24338496844597318,
+   "peak_fy": 0.2932985562123442,
+   "label_fx": 0.21136637394368385,
+   "label_fy": 0.32264893450610943
+  },
+  {
+   "text": "ACT0329.8 (z = 0.61)",
+   "color": "#ff4d4d",
+   "ra": 52.47837,
+   "dec": -52.244525,
+   "align": "center",
+   "peak_x": 3126.6,
+   "peak_y": 2123.5,
+   "label_x": 3307.3,
+   "label_y": 1946.3,
+   "peak_fx": 0.8157078202305177,
+   "peak_fy": 0.5540139104478896,
+   "label_fx": 0.8628463065811103,
+   "label_fy": 0.5077648295001383
+  },
+  {
+   "text": "WH0329.9 (z = 0.61)",
+   "color": "#ff4d4d",
+   "ra": 52.486634,
+   "dec": -52.364103,
+   "align": "center",
+   "peak_x": 2662.6,
+   "peak_y": 1966.5,
+   "label_x": 2730.8,
+   "label_y": 1598.3,
+   "peak_fx": 0.6946532655440862,
+   "peak_fy": 0.5130347328923663,
+   "label_fx": 0.7124413736009136,
+   "label_fy": 0.41697894938549845
+  },
+  {
+   "text": "WH0328.6 (z = 0.79)",
+   "color": "#ff4d4d",
+   "ra": 52.147639,
+   "dec": -52.948876,
+   "align": "left",
+   "peak_x": 129.5,
+   "peak_y": 2097.5,
+   "label_x": 265.8,
+   "label_y": 1995.2,
+   "peak_fx": 0.03377715729422295,
+   "peak_fy": 0.5472228806977744,
+   "label_fx": 0.06935337340787776,
+   "label_fy": 0.5205407186125333
+  },
+  {
+   "text": "WH0332.0 (z = 0.63)",
+   "color": "#ff4d4d",
+   "ra": 52.9932,
+   "dec": -52.241,
+   "align": "right",
+   "peak_x": 3497.4,
+   "peak_y": 887.8,
+   "label_x": 3783.8,
+   "label_y": 1085.5,
+   "peak_fx": 0.9124575547967537,
+   "peak_fy": 0.23162042109621164,
+   "label_fx": 0.9871676086354287,
+   "label_fy": 0.2832059344610111
+  },
+  {
+   "text": "WH0328.7 (z = 0.58)",
+   "color": "#ff4d4d",
+   "ra": 52.176,
+   "dec": -52.6707,
+   "align": "center",
+   "peak_x": 1240.7,
+   "peak_y": 2354.3,
+   "label_x": 1158.8,
+   "label_y": 2204.3,
+   "peak_fx": 0.3236769924537292,
+   "peak_fy": 0.614219751739993,
+   "label_fx": 0.3023312627855363,
+   "label_fy": 0.5750859140149728
+  }
+ ]
+}

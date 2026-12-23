@@ -1,0 +1,479 @@
+{
+  "clusters": [
+    {
+      "id": "1rxsj0603",
+      "name": "Toothbrush Cluster",
+      "group": "merging",
+      "figure": "images/1rxsj0603_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/1rxsj0603/0/0/0.jpg",
+      "viewer": "1rxsj0603",
+      "description": "The Toothbrush cluster has the famous Toothbrush radio relic in the north. The cluster is bullet-like with a ram-pressure stripped tail trailing the southern subcluster.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell115",
+      "name": "Abell 115",
+      "group": "merging",
+      "figure": "images/abell115_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell115/0/0/0.jpg",
+      "viewer": "abell115",
+      "description": "A system with double ram-pressure stripped tails from each subcluster. A single radio relic is seen in the north.",
+      "references": [
+        {
+          "text": "Kim et al. 2019",
+          "url": "https://ui.adsabs.harvard.edu/abs/2019ApJ...874..143K/abstract"
+        },
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell521",
+      "name": "Abell 521",
+      "group": "merging",
+      "figure": "images/abell521_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell521/0/0/0.jpg",
+      "viewer": "abell521",
+      "description": "A somewhat complex system that consists of at least 3 subclusters. Originally, the bright radio relic in the east was known until a candidate counter relic was discovered in the west. Multiple images of a background galaxy are found near the BCG. The A521 field also hosts a couple really cool looking ring galaxies.",
+      "references": [
+        {
+          "text": "Yoon et al. 2020",
+          "url": "https://ui.adsabs.harvard.edu/abs/2020ApJ...903..151Y/abstract"
+        },
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell523",
+      "name": "Abell 523",
+      "group": "merging",
+      "figure": "images/abell523_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell523/0/0/0.jpg",
+      "viewer": "abell523",
+      "description": "A north-south merging system with potentially two subclusters in the north. The northern subcluster is found to be more massive but is faint in X-rays.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell746",
+      "name": "Abell 746",
+      "group": "merging",
+      "figure": "images/abell746_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell746/0/0/0.jpg",
+      "viewer": "abell746",
+      "description": "One of the more complex systems of clusters mergers. Multiple peaks are detected in the mass map and multiple radio relic candidates are found.",
+      "references": [
+        {
+          "text": "Hyeonghan et al. 2024",
+          "url": "https://ui.adsabs.harvard.edu/abs/2024ApJ...962..100H/abstract"
+        },
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell781",
+      "name": "Abell 781",
+      "group": "merging",
+      "figure": "images/abell781_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell781/0/0/0.jpg",
+      "viewer": "abell781",
+      "description": "A good example of the projection of multiple clusters along the line of sight. In the foreground is a merging system called Main that has a nearby subcluster labeled Middle and a more distant cluster labeled North. To the east, is a background galaxy cluster.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell1240",
+      "name": "Abell 1240",
+      "group": "merging",
+      "figure": "images/abell1240_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell1240/0/0/0.jpg",
+      "viewer": "abell1240",
+      "description": "A double radio relic cluster that is part of a vast filamentary structure. The weak-lensing mass distribution is detected for Abell 1240 and its companion A1237 with a candidate bridge running between the two.",
+      "references": [
+        {
+          "text": "Cho et al. 2021",
+          "url": "https://arxiv.org/abs/2109.06879"
+        },
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell1300",
+      "name": "Abell 1300",
+      "group": "merging",
+      "figure": "images/abell1300_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell1300/0/0/0.jpg",
+      "viewer": "abell1300",
+      "description": "The most confusing weak-lensing mass distribution that I have seen so far. The peak is found in the center with a triangular shape at lower significance contours, but the peak is well offset from the brightest X-ray emission. The triangular shape has vertices near the BCGs. The extension of the mass map to the north has great agreement with the X-ray emission.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell1612",
+      "name": "Abell 1612",
+      "group": "merging",
+      "figure": "images/abell1612_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell1612/0/0/0.jpg",
+      "viewer": "abell1612",
+      "description": "A well-detected east-west merger. Two peaks are found in the east. The X-ray data is poor but the system appears to be a dissociative merger.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell2034",
+      "name": "Abell 2034",
+      "group": "merging",
+      "figure": "images/abell2034_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell2034/0/0/0.jpg",
+      "viewer": "abell2034",
+      "description": "A north-south bullet-like merging cluster. All the weak-lensing analyses that exist show an offset of the northern BCG from the mass peak.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell2061",
+      "name": "Abell 2061",
+      "group": "merging",
+      "figure": "images/abell2061_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell2061/0/0/0.jpg",
+      "viewer": "abell2061",
+      "description": "A nearby merging cluster system with a radio relic that is distant from the X-ray emission. The BCG shows fantastic shell structure, which may be a sign of the past merging activity.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell2163",
+      "name": "Abell 2163",
+      "group": "merging",
+      "figure": "images/abell2163_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell2163/0/0/0.jpg",
+      "viewer": "abell2163",
+      "description": "Abell 2163 is a massive galaxy cluster with smaller companions merging with it. The WL mass distribution only picks up the core of the cluster, as the X-ray emission is far more extended. A northern cluster is also detected. Why is the mass map so concentrated in the center and the X-ray emission so extended?",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell2255",
+      "name": "Abell 2255",
+      "group": "merging",
+      "figure": "images/abell2255_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell2255/0/0/0.jpg",
+      "viewer": "abell2255",
+      "description": "A seemingly relaxed system in X-ray emission. WL tells a completely different story with multiple peaks including two that align with the NE radio relic. More radio relics have been found at greater distances and even a radio emission that fills a 20 Mpc region around the cluster. Abell 2255 is a great candidate to study the surrounding large-scale structure.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell2345",
+      "name": "Abell 2345",
+      "group": "merging",
+      "figure": "images/abell2345_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell2345/0/0/0.jpg",
+      "viewer": "abell2345",
+      "description": "Abell 2345 is a system of 3 subclusters with the eastern two having collided to form shocks. The western subcluster is not in the right position to have formed the radio relics (unless it is driving a shock to its east). The central mass peak have no clear BCG associated to it.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell2744",
+      "name": "Abell 2744",
+      "group": "merging",
+      "figure": "images/abell2744_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell2744/0/0/0.jpg",
+      "viewer": "abell2744",
+      "description": "One of the more famous cluster mergers, Abell 2744 hosts at least 4 subclusters (with multiple BCG in the two larger systems). The western mass peak has an offset from the X-ray emission peak.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "abell3411",
+      "name": "Abell 3411",
+      "group": "merging",
+      "figure": "images/abell3411_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/abell3411/0/0/0.jpg",
+      "viewer": "abell3411",
+      "description": "This cluster was shown through a spectral index analysis to have a radio relic that clearly connects to an AGN. It is a difficult cluster to study with WL from the ground because it is close to the galactic plane (many stars) and near the limits on declination the Subaru telescope. The X-ray emission from the cluster shows a large v-shape.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "cizaj2242",
+      "name": "Sausage Cluster",
+      "group": "merging",
+      "figure": "images/cizaj2242_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/cizaj2242/0/0/0.jpg",
+      "viewer": "cizaj2242",
+      "description": "The most famous radio relic cluster with a radio relic in the north that resembles a sausage. The WL mass distribution shows two peaks that are roughly associated to a north and south subcluster. However, the WL mass maps leaves a lot to be desired. The cluster is extremely difficult to study with WL from the ground because of stars from the galactic plane. I would suggest that we know very little about the true mass distribution of the Sausage cluster.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "macsj1149",
+      "name": "MACS J1149",
+      "group": "merging",
+      "figure": "images/macsj1149_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/macs1149/0/0/0.jpg",
+      "viewer": "macs1149",
+      "description": "MACS J1149 is a distant galaxy cluster which makes WL analysis from the ground difficult. Not much detail can be provided from the ground-based imaging.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "macsj1752",
+      "name": "MACS J1752",
+      "group": "merging",
+      "figure": "images/macsj1752_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/macsj1752/0/0/0.jpg",
+      "viewer": "macsj1752",
+      "description": "MACS J1752 is a one of the most massive 1:1 mass ratio mergers known in the Universe. It has a clean pair of radio relics that sit along the merger axis. The cluster hosts strong-lensing images.",
+      "references": [
+        {
+          "text": "Finner et al. 2021",
+          "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...918...72F/abstract"
+        },
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "plckg287",
+      "name": "PLCK G287",
+      "group": "merging",
+      "figure": "images/plckg287_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/plckg287/0/0/0.jpg",
+      "viewer": "plckg287",
+      "description": "One of the most massive galaxy cluster systems in the Universe. The mass distribution is dominated by the central cluster that has two competing BCGs. Two subclusters have been discovered in the central region with two more subclusters along a NW-SE filament. The cluster has at least two radio relics, but it is difficult to separate radio relics from the immense amount of radio emission that is found in the cluster region. In contrast to Abell 2163, here is a massive cluster with a WL detection that extends beyond the bright X-ray emission.",
+      "references": [
+        {
+          "text": "Finner et al. 2017",
+          "url": "https://ui.adsabs.harvard.edu/abs/2017ApJ...851...46F/abstract"
+        },
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "plckg108",
+      "name": "PLCK G108",
+      "group": "merging",
+      "figure": "images/plckg108_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/pszg108/0/0/0.jpg",
+      "viewer": "pszg108",
+      "description": "This is a system that has not been studied in great detail. It has radio relics that are separated by about 3 Mpc. At our ground-based resolution, the mass distribution has a single dominant peak with a subcluster to the northeast. Making an educated guess based on the galaxies in the center, there is a possibility for multiple peaks in the cluster core. There are also blue galaxies that surround the BCG, which may indicate strong lensing.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "rxcj1314",
+      "name": "RXC J1314",
+      "group": "merging",
+      "figure": "images/rxcj1314_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/rxcj1314/0/0/0.jpg",
+      "viewer": "rxcj1314",
+      "description": "A merging system with radio relics at different distances from the barocenter of the cluster. The western subcluster is the more massive of the two. A candidate background cluster is found to the south.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "zwcl0008",
+      "name": "ZwCl 0008",
+      "group": "merging",
+      "figure": "images/zwcl0008_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/zwcl0008/0/0/0.jpg",
+      "viewer": "zwcl0008",
+      "description": "A double radio relic system with gas dissociation from its two dominant mass peaks. It is a difficult cluster to study with WL from the ground because of stars. The short distance of the radio relics from the mass peaks is an interesting feature (standoff distance).",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "zwcl1447",
+      "name": "ZwCl 1447",
+      "group": "merging",
+      "figure": "images/zwcl1447_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/zwcl1447/0/0/0.jpg",
+      "viewer": "zwcl1447",
+      "description": "A double radio relic system with mass peaks that are close together. The southern radio relic has a bow shape that competes with the Sausage cluster. A third mass peak is found in the south which, as of yet, has no X-ray detection.",
+      "references": [
+        {
+          "text": "Lee et al. 2022",
+          "url": "https://ui.adsabs.harvard.edu/abs/2022ApJ...924...18L/abstract"
+        },
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "zwcl1856",
+      "name": "ZwCl 1856",
+      "group": "merging",
+      "figure": "images/zwcl1856_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/zwcl1856/0/0/0.jpg",
+      "viewer": "zwcl1856",
+      "description": "Another double radio relic system with radio relics that have a large linear size. This merging system has a low total mass.",
+      "references": [
+        {
+          "text": "Finner et al. 2021",
+          "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...918...72F/abstract"
+        },
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "zwcl2341",
+      "name": "ZwCl 2341",
+      "group": "merging",
+      "figure": "images/zwcl2341_4pane_SN_auto.jpg",
+      "thumb": "mc2_tiles/zwcl2341/0/0/0.jpg",
+      "viewer": "zwcl2341",
+      "description": "This is a complicated one. The mass distribution shows multiple peaks but none are in great agreement with the galaxies. There are two radio relics and evidence of gas dissociation. There may also be a background cluster.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract"
+        }
+      ]
+    },
+    {
+      "id": "spt2023",
+      "name": "SPT2023-5535",
+      "group": "merging",
+      "figure": "images/SPT2023.jpg",
+      "thumb": "images/SPT2023.jpg",
+      "viewer": null,
+      "description": "A merging galaxy cluster with a radio relic that is inverted. The relic was discovered in the ASKAP/EMU pilot survey.",
+      "references": [
+        {
+          "text": "Hyeonghan et al. 2020",
+          "url": "https://ui.adsabs.harvard.edu/abs/2020ApJ...900..127H/abstract"
+        }
+      ]
+    },
+    {
+      "id": "xlssc122",
+      "name": "XLSSC 122",
+      "group": "distant",
+      "figure": "images/web/xlssc122_jwst.jpg",
+      "thumb": "images/web/xlssc122_jwst.jpg",
+      "viewer": null,
+      "page": {
+        "text": "JWST data release and HST comparison",
+        "url": "xlssc122.html"
+      },
+      "description": "A galaxy cluster at redshift z = 1.98, seen at cosmic noon. JWST imaging reveals giant strong-lensing arcs that signal a highly concentrated cluster core, and asymmetric intracluster light suggesting ongoing merger activity.",
+      "references": [
+        {
+          "text": "Finner et al. 2025",
+          "url": "https://doi.org/10.3847/2041-8213/ae1d80"
+        }
+      ]
+    },
+    {
+      "id": "sparcs1049",
+      "name": "SpARCS J1049+56",
+      "group": "distant",
+      "figure": "images/sparcs1049_wl.jpg",
+      "thumb": "images/sparcs1049_wl.jpg",
+      "viewer": null,
+      "description": "An emerging galaxy cluster at redshift z = 1.71. Infrared weak lensing constrains its mass, and X-ray observations show evidence of runaway gas cooling in the absence of supermassive black hole feedback.",
+      "references": [
+        {
+          "text": "Finner et al. 2020",
+          "url": "https://doi.org/10.3847/1538-4357/ab7bdb"
+        },
+        {
+          "text": "Hlavacek-Larrondo et al. 2020",
+          "url": "https://doi.org/10.3847/2041-8213/ab9ca5"
+        }
+      ]
+    }
+  ]
+}

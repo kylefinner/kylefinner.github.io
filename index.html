@@ -1,679 +1,345 @@
-<!DOCTYPE HTML>
-<!--
-  Hielo by TEMPLATED
-  templated.co @templatedco
-  Released for free under the Creative Commons Attribution 3.0 license (templated.co/license)
--->
-<html>
-  <head>
-    <title>Dr. Kyle Finner</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- TEMPLATED and custom CSS -->
-    <link rel="stylesheet" href="assets/css/main.css" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kyle Finner | Astronomer</title>
+  <meta name="description" content="Kyle Finner is an astronomer who maps the dark matter in galaxy clusters by the way their gravity bends light. Explore the clusters, the images and the questions.">
+  <meta property="og:title" content="Kyle Finner | Astronomer">
+  <meta property="og:description" content="Most of the universe is invisible. I make maps of it.">
+  <meta property="og:image" content="https://kylefinner.github.io/images/web/roman_hero.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305080f'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23f2c879'/%3E%3Cpath d='M6 21a11 11 0 0 1 20 0' fill='none' stroke='%238fd0ff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kyle Finner",
+    "jobTitle": "Astronomer",
+    "affiliation": { "@type": "Organization", "name": "IPAC, California Institute of Technology" },
+    "url": "https://kylefinner.github.io/",
+    "sameAs": ["https://orcid.org/0000-0002-4462-0709", "https://github.com/kylefinner"],
+    "knowsAbout": ["Gravitational lensing", "Dark matter", "Galaxy clusters", "James Webb Space Telescope"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Inline style to display sub-project links in 3 columns -->
-    <style>
-      /* Make the projectLinks <ul> a flex container so that each <li>
-         can be displayed side by side. */
-      #projectLinks {
-        display: flex;
-        flex-wrap: wrap;     /* allow wrapping on small screens */
-        gap: 1rem;           /* space between items */
-        padding-left: 0;     /* remove default UL padding if you like */
-        justify-content: center; /* or space-between, etc. */
-      }
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Kyle Finner</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#lensing">Gravitational lensing</a></li>
+          <li><a href="#stories">Stories</a></li>
+          <li><a href="#questions">Questions</a></li>
+          <li><a href="#clusters">Gallery</a></li>
+          <li><a href="#data">Explore</a></li>
+          <li><a href="#papers">Papers</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-      /* Each <li> tries to occupy ~1/3 of the row, wrapping as needed */
-      #projectLinks li {
-        list-style: none;
-        text-align: center;
-        flex: 1 1 calc(33% - 1rem);  /* 3 columns, minus the gap */
-        box-sizing: border-box;
-        min-width: 120px;            /* don't shrink too small */
-      }
+  <main id="main">
 
-      /* Optional: on narrower screens, switch to 2 columns */
-      @media (max-width: 600px) {
-        #projectLinks li {
-          flex: 1 1 calc(50% - 1rem);
-        }
-      }
-
-      #projectsColumn h2 { text-align:center; display:block; width:100%; }
-
-    </style>
-    <style>
-      .cluster-col   { flex: 1; min-width: 260px; }
-      .cluster-links a { display:block; margin:0.3em 0; }
-    </style>
-
-  </head>
-  <body>
-
-    <!-- Header (Optional) -->
-    <header id="header" class="alt">
-      <div class="logo"><a href="index.html">Kyle Finner</a></div>
-      <a href="#menu">Menu</a>
-    </header>
-
-    <!-- Nav (Optional) -->
-    <nav id="menu">
-      <ul class="links">
-        <li><a href="index.html">Home</a></li>
-        <li><a target="_blank" rel="noopener" href="images/KFCV_2024.pdf">CV</a></li>
-        <li><a target="_blank" rel="noopener" href="http://www.mergingclustercollaboration.org/">MC2</a></li>
-        <li><a href="mc2_viewer.html">MC2 Image Archive</a></li>
-        <li><a target="_blank" rel="noopener" href="images/bullet-cluster-jwst-webb.pdf">Bullet Cluster</a></li>
-      </ul>
-    </nav>
-
-    <!-- Example "Hero" or Banner Section (Optional) -->
-    <section class="banner full">
-      <article>
-        <img src="images/photography-of-night-sky_lowres.jpg" alt="" />
-        <div class="inner">
-          <header>
-            <p>Dark Matter | Gravitational Lensing | Galaxy Clusters</p>
-            <h2>Kyle Finner</h2>
-            <h4>
-              <i>In search of the answers to questions unknown
-                <small style="font-size:60%;">&nbsp;&mdash; J.&nbsp;D.</small>
-              </i>
-            </h4>
-          </header>
-        </div>
-      </article>
-    </section>
-
-    <!-- About Me & Projects (two columns) -->
-    <section id="two" class="wrapper style3">
-      <div class="inner">
-        <div class="row uniform">
-          <!-- Column 1: About Me -->
-          <div class="6u 12u$(small)">
-            <header class="align-left">
-              <h2>About Me</h2>
-              I am an Astronomer at the California Institute of Technology / IPAC.<br>
-              My primary research interests are:
-                <li>Developing and applying gravitational lensing techniques</li>
-                <li>The properties of dark matter</li>
-                <li>Formation and evolution of the large-scale structure of the universe</li>
-                <li>Astrophysical processes of the intracluster medium</li>
-                <li>Telescope instrumentation</li>
-
-              My <a target="_blank" rel="noopener" href="images/KFCV_2024.pdf">CV.</a>
-            </header>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <img class="hero-bg" src="images/web/roman_hero.jpg" alt="" fetchpriority="high">
+      <div class="wrap hero-grid">
+        <div class="hero-intro">
+          <p class="eyebrow">Dark matter · Gravitational lensing · Galaxy clusters</p>
+          <h1>Kyle Finner</h1>
+          <p class="epigraph">&ldquo;In search of the answers to questions unknown&rdquo; &mdash; J.&nbsp;D.</p>
+          <p class="hero-lede">Most of the universe is invisible. I make maps of it.</p>
+          <p class="hero-sub">I&rsquo;m an astronomer. I use the way gravity bends light to find the dark matter in galaxy clusters, the largest bound structures the universe has built.</p>
+          <div class="btn-row">
+            <a class="btn primary" href="#lensing">See how it works</a>
+            <a class="btn" href="#roman">My latest result</a>
+            <a class="btn" href="#clusters">Wander the gallery</a>
           </div>
-
-          <!-- Column 2: Projects (Dynamic) -->
-					<div class="6u 12u$(small)" id="projectsColumn">
-					  <header class="align-left" style="position: relative;">
-					    <h2>Projects</h2>
-
-					    <!-- Right-aligned link container -->
-					    <div id="backLink" style="float: right; margin-top: -2em;">
-					      <!-- Initially hidden or empty; we show it in loadCategory if needed -->
-					    </div>
-
-					    <ul id="projectLinks">
-					      <li><a href="#" onclick="event.preventDefault(); loadCategory('merging');">Merging Clusters</a></li>
-					      <li><a href="#" onclick="event.preventDefault(); loadCategory('distant');">Distant Clusters</a></li>
-                <li><a href="xlssc122.html">XLSSC 122</a></li>
-                <li><a href="cluster_dashboard.html">Cluster Dashboard</a></li>
-                <li><a href="mc2_viewer.html">MC2 Image Archive</a></li>
-					    </ul>
-					  </header>
-					</div>
-        </div><!-- .row.uniform -->
-      </div><!-- .inner -->
+        </div>
+        <aside class="about-card" id="about" aria-label="About me">
+          <div class="about-side">
+            <img class="portrait" src="images/web/kyle.jpg" alt="Kyle Finner" width="640" height="634">
+            <p class="about-links"><a href="images/KFCV_2024.pdf" target="_blank" rel="noopener">CV</a> <a href="https://orcid.org/0000-0002-4462-0709" target="_blank" rel="noopener">ORCID</a> <a href="https://github.com/kylefinner" target="_blank" rel="noopener">GitHub</a></p>
+          </div>
+          <div class="about-body">
+            <p class="eyebrow">About</p>
+            <h2>Hi, I&rsquo;m Kyle</h2>
+            <p>I&rsquo;m an astronomer at Caltech/IPAC in Pasadena, California.</p>
+            <p>My path to becoming an astronomer was not a straight line. I grew up in Whitehorse, Yukon, and first aspired to be a professional soccer player. I played for the UVic Vikes and won a national championship in 2007. Then I was an English teacher in Busan, South Korea. After that, I went back to school to become an astronomer, at the University of Victoria and then Yonsei University in Seoul.</p>
+            <p>These days I split my time between looking at galaxy clusters and helping to get the next space telescopes ready.</p>
+          </div>
+        </aside>
+      </div>
+      <p class="hero-credit">The galaxy cluster Abell 3128, seen with the Roman Space Telescope · <a href="#roman">what is in this image</a></p>
     </section>
 
-    <!-- SINGLE CLUSTER PANEL (Image Left, Text Right) -->
-    <section id="clusterDisplay" class="wrapper style2">
-      <div class="inner" id="clusterPanel" style="text-align:center;">
-        <!-- Initially empty; show a placeholder: -->
-        <p><em>Select a cluster from the right column to view its details.</em></p>
+    <!-- Lensing -->
+    <section id="lensing">
+      <div class="wrap">
+        <div class="lens-head">
+          <div>
+            <p class="eyebrow">Gravitational lensing</p>
+            <h2>How do you weigh something you can&rsquo;t see?</h2>
+          </div>
+          <div>
+            <p>Mass bends light. A galaxy cluster is massive enough to distort the images of the galaxies behind it, stretching them into arcs and, when the alignment is exact, into a complete ring.</p>
+            <p>The distortion responds to all of the mass, whether or not it shines. I measure the shapes of thousands of background galaxies and reconstruct the mass that distorted them, dark matter included.</p>
+          </div>
+        </div>
+        <div class="lens-panels">
+          <figure>
+            <div class="lens-frame">
+              <canvas id="lensCanvas" role="img" aria-label="Interactive demonstration: a gravitational lens moving across a field of background galaxies, which stretch into arcs around it."></canvas>
+              <p class="lens-hint">Move the lens</p>
+            </div>
+            <figcaption><strong>On the sky.</strong> Move the lens across the field and watch the background galaxies distort. The dashed circle marks where the green galaxy really is.</figcaption>
+          </figure>
+          <figure>
+            <div class="lens-frame">
+              <canvas id="rayCanvas" role="img" aria-label="Three-dimensional view: light from the green background galaxy bends as it passes the cluster and converges on the telescope."></canvas>
+              <p class="lens-hint">Drag to rotate</p>
+            </div>
+            <figcaption><strong>In 3D.</strong> The green galaxy&rsquo;s light bends at the cluster on its way to the telescope. Dotted lines show where the galaxy appears to be; the dashed line is the path its light would take with no cluster. Angles are exaggerated.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <!-- Footer (Optional) -->
-    <footer id="footer">
-      <div class="container">
-        <ul class="icons">
-          <!-- Social media icons or links, if desired -->
+    <!-- Roman: Abell 3128 -->
+    <section id="roman" class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Roman Space Telescope</p>
+          <h2>One picture, three depths of the universe</h2>
+          <p>This is the galaxy cluster Abell 3128, seen with the Nancy Grace Roman Space Telescope. The full image has 2.5 billion pixels. Slide across it to see what gravitational lensing finds in it.</p>
+        </div>
+        <div class="compare wide">
+          <img src="images/web/a3128_roman_field.jpg" alt="Roman Space Telescope colour image of the galaxy cluster Abell 3128" width="2400" height="1617" loading="lazy" draggable="false">
+          <img class="compare-top" src="images/web/a3128_roman_mass.jpg" alt="The same image with the weak-lensing mass map overlaid in three colours, one for each distance" width="2400" height="1617" loading="lazy" draggable="false">
+          <span class="compare-label left">What Roman sees</span>
+          <span class="compare-label right">Where the mass is</span>
+          <div class="compare-line"></div>
+          <input type="range" min="0" max="100" value="55" step="0.5" aria-label="Slide between the Roman image and the mass map">
+        </div>
+        <div class="btn-row" style="margin-top:22px">
+          <a class="btn primary" href="a3128_roman.html">Zoom into the full image</a>
+          <span class="muted" style="align-self:center;font-size:0.93rem">Switch the mass contours on and off as you explore.</span>
+        </div>
+        <ul class="depth-list">
+          <li><span class="dot" style="background:#4da6ff"></span><div><strong>Abell 3128</strong> The cluster in the foreground. Its light has travelled for about 800 million years.</div></li>
+          <li><span class="dot" style="background:#3df07a"></span><div><strong>A second layer</strong> More clusters far behind it, seen as they were about 4.7 billion years ago.</div></li>
+          <li><span class="dot" style="background:#ff4d4d"></span><div><strong>A third layer</strong> Farther still, about 6 to 7 billion years back.</div></li>
         </ul>
       </div>
-      <div class="copyright">
-        &copy; Kyle Finner. All rights reserved. | Hielo by TEMPLATED
-      </div>
-    </footer>
+    </section>
 
-    <!-- TEMPLATED Scripts -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/jquery.scrollex.min.js"></script>
-    <script src="assets/js/skel.min.js"></script>
-    <script src="assets/js/util.js"></script>
-    <script src="assets/js/main.js"></script>
-
-    <!-- Custom JavaScript for dynamic project panel -->
-    <!-- ▸ BEGIN FULL <script> BLOCK ◂ -->
-<script>
-  /* ─────────────────────────────────────────────────────────────
-     0) CONSTANTS
-     ───────────────────────────────────────────────────────────── */
-  /* Root URL of the shared Box folder that holds all cluster files */
-  const boxBase = 'https://caltech.box.com/shared/static/soy3ftcvpyrxh8tv0mpqka8ubpc59665';
-
-  /* HTML for the two top-level project links (reset state) */
-  const defaultLinksHTML = `
-    <li><a href="#" onclick="event.preventDefault(); loadCategory('merging');">Merging Clusters</a></li>
-    <li><a href="#" onclick="event.preventDefault(); loadCategory('distant');">Distant Clusters</a></li>
-    <li><a href="xlssc122.html">XLSSC 122</a></li>
-    <li><a href="cluster_dashboard.html">Cluster Dashboard</a></li>
-    <li><a href="mc2_viewer.html">MC2 Image Archive</a></li>
-  `;
-
-  /* ─────────────────────────────────────────────────────────────
-     1) DATA  (projectsData & clusterDetails)
-     ───────────────────────────────────────────────────────────── */
-  /* projectsData lists every cluster ID and display name */
-  const projectsData = {
-    merging: [
-      { id: '1rxsj0603',  name: 'Toothbrush Cluster' },
-      { id: 'abell115',    name: 'Abell 115' },
-      { id: 'abell521',    name: 'Abell 521' },
-      { id: 'abell523',    name: 'Abell 523' },
-      { id: 'abell746',    name: 'Abell 746' },
-      { id: 'abell781',    name: 'Abell 781' },
-      { id: 'abell1240',   name: 'Abell 1240' },
-      { id: 'abell1300',   name: 'Abell 1300' },
-      { id: 'abell1612',   name: 'Abell 1612' },
-      { id: 'abell2034',   name: 'Abell 2034' },
-      { id: 'abell2061',   name: 'Abell 2061' },
-      { id: 'abell2163',   name: 'Abell 2163' },
-      { id: 'abell2255',   name: 'Abell 2255' },
-      { id: 'abell2345',   name: 'Abell 2345' },
-      { id: 'abell2744',   name: 'Abell 2744' },
-      { id: 'abell3411',   name: 'Abell 3411' },
-      { id: 'cizaj2242',   name: 'Sausage Cluster' },
-      { id: 'macsj1149',   name: 'MACS J1149' },
-      { id: 'macsj1752',   name: 'MACS J1752' },
-      { id: 'plckg287',    name: 'PLCK G287' },
-      { id: 'plckg108',    name: 'PLCK G108' },
-      { id: 'rxcj1314',    name: 'RXC J1314' },
-      { id: 'zwcl0008',    name: 'ZwCl 0008' },
-      { id: 'zwcl1447',    name: 'ZwCl 1447' },
-      { id: 'zwcl1856',    name: 'ZwCl 1856' },
-      { id: 'zwcl2341',    name: 'ZwCl 2341' },
-      { id: 'spt2023',     name: 'SPT2023-5535' },
-      { id: 'mccollab',    name: 'Merging Cluster Collaboration' },
-    ],
-    distant: [
-      { id: 'sparcs_xray', name: 'SpARCS J1049+56 (X-ray)' },
-      { id: 'sparcs_wl',   name: 'SpARCS J1049+56 (Weak Lensing)' }
-    ]
-  };
-
-  /* clusterDetails contains rich data for clusters you’ve already
-     customized.  For brevity, only Abell 1240 is shown here—you can
-     keep all your existing entries.  The script adds defaults for
-     any IDs not present.                                         */
-  const clusterDetails = {
-
-    '1rxsj0603': {
-      title: 'Toothbrush Cluster',
-      image: 'images/1rxsj0603_4pane_SN_auto.jpg',
-      alt:   '1rxsj0603',
-      paragraph: `
-        The Toothbrush cluster has the famous Toothbrush radio relic in the north. The cluster is bullet-like with a ram-pressure stripped tail trailing the southern subcluster.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell115: {
-      title: 'Abell 115',
-      image: 'images/abell115_4pane_SN_auto.jpg',
-      alt:   'Abell 115',
-      paragraph: `
-        A system with double ram-pressure stripped tails from each subcluster. A single radio relic is seen in the north.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2019ApJ...874..143K/abstract', text: 'Kim et al. 2019' },
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell521: {
-      title: 'Abell 521',
-      image: 'images/abell521_4pane_SN_auto.jpg',
-      alt:   'Abell 521',
-      paragraph: `
-        A somewhat complex system that consists of at least 3 subclusters. Originally, the bright radio relic in the east was known until a candidate counter relic was discovered in the west. Multiple images of a background galaxy are found near the BCG. The A521 field also hosts a couple really cool looking ring galaxies.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2020ApJ...903..151Y/abstract', text: 'Yoon et al. 2020' },
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell523: {
-      title: 'Abell 523',
-      image: 'images/abell523_4pane_SN_auto.jpg',
-      alt:   'Abell 523',
-      paragraph: `
-        A north-south merging system with potentially two subclusters in the north. The northern subcluster is found to be more massive but is faint in X-rays.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell746: {
-      title: 'Abell 746',
-      image: 'images/abell746_4pane_SN_auto.jpg',
-      alt:   'Abell 746',
-      paragraph: `
-        One of the more complex systems of clusters mergers. Multiple peaks are detected in the mass map and multiple radio relic candidates are found.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2024ApJ...962..100H/abstract', text: 'Hyeonghan et al. 2024' },
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell781: {
-      title: 'Abell 781',
-      image: 'images/abell781_4pane_SN_auto.jpg',
-      alt:   'Abell 781',
-      paragraph: `
-        A good example of the projection of multiple clusters along the line of sight. In the foreground is a merging system called Main that has a nearby subcluster labeled Middle and a more distant cluster labeled North. To the east, is a background galaxy cluster.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell1240: {
-      title: 'Abell 1240',
-      image: 'images/abell1240_4pane_SN_auto.jpg',
-      alt:   'Abell 1240',
-      paragraph: `
-        A double radio relic cluster that is part of a vast filamentary structure.
-        The weak-lensing mass distribution is detected for Abell 1240 and its companion A1237 with a candidate bridge running between the two.
-      `,
-      references: [
-        { url: 'https://arxiv.org/abs/2109.06879', text: 'Cho et al. 2021' },
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell1300: {
-      title: 'Abell 1300',
-      image: 'images/abell1300_4pane_SN_auto.jpg',
-      alt:   'Abell 1300',
-      paragraph: `
-        The most confusing weak-lensing mass distribution that I have seen so far. The peak is found in the center with a triangular shape at lower significance contours, but the peak is well offset from the brightest X-ray emission. The triangular shape has vertices near the BCGs. The extension of the mass map to the north has great agreement with the X-ray emission.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell1612: {
-      title: 'Abell 1612',
-      image: 'images/abell1612_4pane_SN_auto.jpg',
-      alt:   'Abell 1612',
-      paragraph: `
-        A well-detected east-west merger. Two peaks are found in the east. The X-ray data is poor but the system appears to be a dissociative merger.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell2034: {
-      title: 'Abell 2034',
-      image: 'images/abell2034_4pane_SN_auto.jpg',
-      alt:   'Abell 2034',
-      paragraph: `
-        A north-south bullet-like merging cluster. All the weak-lensing analyses that exist show an offset of the northern BCG from the mass peak.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell2061: {
-      title: 'Abell 2061',
-      image: 'images/abell2061_4pane_SN_auto.jpg',
-      alt:   'Abell 2061',
-      paragraph: `
-        A nearby merging cluster system with a radio relic that is distant from the X-ray emission. The BCG shows fantastic shell structure, which may be a sign of the past merging activity.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell2163: {
-      title: 'Abell 2163',
-      image: 'images/abell2163_4pane_SN_auto.jpg',
-      alt:   'Abell 2163',
-      paragraph: `
-        Abell 2163 is a massive galaxy cluster with smaller companions merging with it. The WL mass distribution only picks up the core of the cluster, as the X-ray emission is far more extended. A northern cluster is also detected. Why is the mass map so concentrated in the center and the X-ray emission so extended?
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell2255: {
-      title: 'Abell 2255',
-      image: 'images/abell2255_4pane_SN_auto.jpg',
-      alt:   'Abell 2255',
-      paragraph: `
-        A seemingly relaxed system in X-ray emission. WL tells a completely different story with multiple peaks including two that align with the NE radio relic. More radio relics have been found at greater distances and even a radio emission that fills a 20 Mpc region around the cluster. Abell 2255 is a great candidate to study the surrounding large-scale structure.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell2345: {
-      title: 'Abell 2345',
-      image: 'images/abell2345_4pane_SN_auto.jpg',
-      alt:   'Abell 2345',
-      paragraph: `
-        Abell 2345 is a system of 3 subclusters with the eastern two having collided to form shocks. The western subcluster is not in the right position to have formed the radio relics (unless it is driving a shock to its east). The central mass peak have no clear BCG associated to it.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell2744: {
-      title: 'Abell 2744',
-      image: 'images/abell2744_4pane_SN_auto.jpg',
-      alt:   'Abell 2744',
-      paragraph: `
-        One of the more famous cluster mergers, Abell 2744 hosts at least 4 subclusters (with multiple BCG in the two larger systems). The western mass peak has an offset from the X-ray emission peak.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    abell3411: {
-      title: 'Abell 3411',
-      image: 'images/abell3411_4pane_SN_auto.jpg',
-      alt:   'Abell 3411',
-      paragraph: `
-        This cluster was shown through a spectral index analysis to have a radio relic that clearly connects to an AGN. It is a difficult cluster to study with WL from the ground because it is close to the galactic plane (many stars) and near the limits on declination the Subaru telescope. The X-ray emission from the cluster shows a large v-shape.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    cizaj2242: {
-      title: 'Sausage Cluster',
-      image: 'images/cizaj2242_4pane_SN_auto.jpg',
-      alt:   'Sausage Cluster',
-      paragraph: `
-        The most famous radio relic cluster with a radio relic in the north that resembles a sausage. The WL mass distribution shows two peaks that are roughly associated to a north and south subcluster. However, the WL mass maps leaves a lot to be desired. The cluster is extremely difficult to study with WL from the ground because of stars from the galactic plane. I would suggest that we know very little about the true mass distribution of the Sausage cluster.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    macsj1149: {
-      title: 'MACS J1149',
-      image: 'images/macsj1149_4pane_SN_auto.jpg',
-      alt:   'MACS J1149',
-      paragraph: `
-        MACS J1149 is a distant galaxy cluster which makes WL analysis from the ground difficult. Not much detail can be provided from the ground-based imaging.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    macsj1752: {
-      title: 'MACS J1752',
-      image: 'images/macsj1752_4pane_SN_auto.jpg',
-      alt:   'MACS J1752',
-      paragraph: `
-        MACS J1752 is a one of the most massive 1:1 mass ratio mergers known in the Universe. It has a clean pair of radio relics that sit along the merger axis. The cluster hosts strong-lensing images.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2021ApJ...918...72F/abstract', text: 'Finner et al. 2021' },
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    plckg287: {
-      title: 'PLCK G287',
-      image: 'images/plckg287_4pane_SN_auto.jpg',
-      alt:   'PLCK G287',
-      paragraph: `
-        One of the most massive galaxy cluster systems in the Universe. The mass distribution is dominated by the central cluster that has two competing BCGs. Two subclusters have been discovered in the central region with two more subclusters along a NW-SE filament. The cluster has at least two radio relics, but it is difficult to separate radio relics from the immense amount of radio emission that is found in the cluster region. In contrast to Abell 2163, here is a massive cluster with a WL detection that extends beyond the bright X-ray emission.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2017ApJ...851...46F/abstract', text: 'Finner et al. 2017' },
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    plckg108: {
-      title: 'PLCK G108',
-      image: 'images/plckg108_4pane_SN_auto.jpg',
-      alt:   'PLCK G108',
-      paragraph: `
-        This is a system that has not been studied in great detail. It has radio relics that are separated by about 3 Mpc. At our ground-based resolution, the mass distribution has a single dominant peak with a subcluster to the northeast. Making an educated guess based on the galaxies in the center, there is a possibility for multiple peaks in the cluster core. There are also blue galaxies that surround the BCG, which may indicate strong lensing.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    rxcj1314: {
-      title: 'RXC J1314',
-      image: 'images/rxcj1314_4pane_SN_auto.jpg',
-      alt:   'RXC J1314',
-      paragraph: `
-        A merging system with radio relics at different distances from the barocenter of the cluster. The western subcluster is the more massive of the two. A candidate background cluster is found to the south.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    zwcl0008: {
-      title: 'ZwCl 0008',
-      image: 'images/zwcl0008_4pane_SN_auto.jpg',
-      alt:   'ZwCl 0008',
-      paragraph: `
-        A double radio relic system with gas dissociation from its two dominant mass peaks. It is a difficult cluster to study with WL from the ground because of stars. The short distance of the radio relics from the mass peaks is an interesting feature (standoff distance).
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    zwcl1447: {
-      title: 'ZwCl 1447',
-      image: 'images/zwcl1447_4pane_SN_auto.jpg',
-      alt:   'ZwCl 1447',
-      paragraph: `
-        A double radio relic system with mass peaks that are close together. The southern radio relic has a bow shape that competes with the Sausage cluster. A third mass peak is found in the south which, as of yet, has no X-ray detection.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2022ApJ...924...18L/abstract', text: 'Lee et al. 2022' },
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    zwcl1856: {
-      title: 'ZwCl 1856',
-      image: 'images/zwcl1856_4pane_SN_auto.jpg',
-      alt:   'ZwCl 1856',
-      paragraph: `
-        Another double radio relic system with radio relics that have a large linear size. This merging system has a low total mass.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2021ApJ...918...72F/abstract', text: 'Finner et al. 2021' },
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    zwcl2341: {
-      title: 'ZwCl 2341',
-      image: 'images/zwcl2341_4pane_SN_auto.jpg',
-      alt:   'ZwCl 2341',
-      paragraph: `
-        This is a complicated one. The mass distribution shows multiple peaks but none are in great agreement with the galaxies. There are two radio relics and evidence of gas dissociation. There may also be a background cluster.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2025ApJS..277...28F/abstract', text: 'Finner et al. 2025' }
-      ]
-    },
-
-    spt2023: {
-      title: 'SPT2023-5535',
-      image: 'images/SPT2023.jpg',
-      alt:   'SPT2023-5535',
-      paragraph: `
-        A merging galaxy cluster with a radio relic that is inverted. The relic was discovered in the ASKAP/EMU pilot survey.
-      `,
-      references: [
-        { url: 'https://ui.adsabs.harvard.edu/abs/2020ApJ...900..127H/abstract', text: 'Hyeonghan et al. 2020' }
-      ]
-    }
-
-    /* … keep your other custom clusters here … */
-  };
-
-  /* ─────────────────────────────────────────────────────────────
-     2)  FILL IN DEFAULT INFO FOR ANY CLUSTER MISSING DETAILS
-     ───────────────────────────────────────────────────────────── */
-  Object.values(projectsData).flat().forEach(({ id, name }) => {
-    if (!clusterDetails[id]) {
-      clusterDetails[id] = {
-        title: name,
-        image: `images/${id}_4pane_SN_auto.jpg`,
-        alt:   name,
-        paragraph: `Two-sentence placeholder summary for ${name}.`,
-        references: []
-      };
-    }
-  });
-
-  /* ─────────────────────────────────────────────────────────────
-     4)  VIEW-LOGIC  (reset, loadCategory, showCluster)
-     ───────────────────────────────────────────────────────────── */
-  function resetProjects() {
-    document.getElementById('projectLinks').innerHTML = defaultLinksHTML;
-    document.getElementById('backLinkFlex').style.display = 'none';
-    document.getElementById('backLink').innerHTML = '';
-  }
-
-  function loadCategory(category) {
-    const ul = document.getElementById('projectLinks');
-    ul.innerHTML = '';
-
-    projectsData[category].forEach(({ id, name }) => {
-      const li = document.createElement('li');
-      const a  = document.createElement('a');
-      a.href   = '#';
-      a.textContent = name;
-      a.onclick = e => { e.preventDefault(); showCluster(id); };
-      li.appendChild(a);
-      ul.appendChild(li);
-    });
-
-    /* show the right-aligned “Back” link */
-    document.getElementById('backLinkFlex').style.display = 'inline';
-    document.getElementById('backLink').innerHTML = `
-  <a href="#" onclick="event.preventDefault(); resetProjects();">&larr; Back to Projects</a>
-`;
-
-  }
-
-  /* Per-cluster download links, written by scripts/mc2_zenodo.py into
-     assets/data/mc2_downloads.json. They point either at Merging_Clusters/
-     on this site or at the MC2 Zenodo record. */
-  const downloadsReady = fetch('assets/data/mc2_downloads.json')
-    .then(r => (r.ok ? r.json() : null))
-    .catch(() => null);
-
-  const DOWNLOAD_LABELS = {
-    color_jpg: 'Download the colour image jpg.',
-    wcs_head:  'Download the wcs .head file.',
-    mass_map:  'Download the mass map.'
-  };
-
-  async function renderDownloads(id, col) {
-    const manifest = await downloadsReady;
-    if (!col.isConnected) return;            // another cluster was opened meanwhile
-    const files = manifest && manifest.clusters && manifest.clusters[id];
-    if (!files) { col.remove(); return; }   // no downloadable data for this cluster
-
-    const links = Object.keys(DOWNLOAD_LABELS)
-      .filter(kind => files[kind])
-      .map(kind => `<a target="_blank" rel="noopener" href="${files[kind]}">${DOWNLOAD_LABELS[kind]}</a>`)
-      .join('');
-    const archive = manifest.doi
-      ? `<p style="margin-top:0.8em;">Archived on Zenodo:
-           <a target="_blank" rel="noopener" href="https://doi.org/${manifest.doi}">doi:${manifest.doi}</a></p>`
-      : '';
-    col.innerHTML = `
-      <h4>Cluster WL Data</h4>
-      <div class="cluster-links">${links}</div>
-      ${archive}
-    `;
-  }
-
-  function showCluster(id) {
-    const c = clusterDetails[id];
-    if (!c) return;
-
-    // 1) build your three-column HTML (the data column is filled in by renderDownloads)
-    const refButtons = c.references
-      .map(r => `<a class="button alt" target="_blank" href="${r.url}">${r.text}</a>`)
-      .join(' ');
-    const panelHTML = `
-      <div class="box"
-           style="margin:auto;max-width:1100px;display:flex;flex-wrap:wrap;gap:1.5rem;">
-        <div class="cluster-col">
-          <img src="${c.image}" alt="${c.alt}" style="width:100%;height:auto;">
+    <!-- Stories -->
+    <section id="stories">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Stories</p>
+          <h2>Two things the sky showed us lately</h2>
         </div>
-        <div class="cluster-col" style="text-align:left;">
-          <h3>${c.title}</h3>
-          <p>${c.paragraph}</p>
-          <footer style="display:flex;flex-wrap:wrap;gap:.5rem 1rem;">${refButtons}</footer>
+        <div class="feature-grid">
+          <article class="feature">
+            <img src="images/web/bullet_card.jpg" alt="JWST image of the Bullet Cluster" loading="lazy" width="1200" height="793">
+            <div class="feature-body">
+              <h3>The collision that dark matter walked away from</h3>
+              <p>In the Bullet Cluster, 3.8 billion light-years away, two galaxy clusters have passed straight through each other. Their hot gas collided and was left behind in the middle. The mass was not: it carried on with the galaxies, as if nothing had happened.</p>
+              <p>With JWST we could see many more faint galaxies behind the cluster than ever before, and trace where that mass is in far finer detail.</p>
+              <ul class="press-list">
+                <li><a href="https://science.nasa.gov/missions/webb/nasa-webb-pierces-bullet-cluster-refines-its-mass/" target="_blank" rel="noopener">Read the story at NASA</a></li>
+                <li><a href="https://www.scientificamerican.com/article/nasas-jwst-hunts-dark-matter-in-stunning-image-of-bullet-cluster/" target="_blank" rel="noopener">Phil Plait on the image, in Scientific American</a></li>
+                <li><a href="images/bullet-cluster-jwst.jpg" target="_blank" rel="noopener">See the full image (8.6 MB)</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="compare">
+              <img src="images/web/xlssc122_hst.jpg" alt="The galaxy cluster XLSSC 122 seen by the Hubble Space Telescope" width="1000" height="1000" loading="lazy" draggable="false">
+              <img class="compare-top" src="images/web/xlssc122_jwst.jpg" alt="The same field seen by JWST" width="1000" height="1000" loading="lazy" draggable="false">
+              <span class="compare-label left">Hubble</span>
+              <span class="compare-label right">Webb</span>
+              <div class="compare-line"></div>
+              <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Slide between the Hubble and Webb images">
+            </div>
+            <div class="feature-body">
+              <h3>A cluster that grew up too fast</h3>
+              <p>We see XLSSC 122 as it was about 10 billion years ago, when clusters like it should still have been under construction. Yet JWST shows giant arcs of bent light around its center, the mark of a dense, heavy core.</p>
+              <p>It is the most distant cluster known to bend light this strongly, and it is hard to explain how it became so massive so early. Slide across the image to compare Hubble&rsquo;s view with Webb&rsquo;s.</p>
+              <ul class="press-list">
+                <li><a href="https://www.ipac.caltech.edu/news/new-jwst-images-of-abnormally-well-developed-galaxy-cluster-open-up-the-cosmic-noon-frontier" target="_blank" rel="noopener">Read the story at IPAC</a></li>
+                <li><a href="https://www.universetoday.com/articles/another-early-universe-surprise-from-the-jwst-a-mature-galaxy-cluster" target="_blank" rel="noopener">Universe Today on the surprise</a></li>
+                <li><a href="xlssc122.html">Explore the images and data</a></li>
+              </ul>
+            </div>
+          </article>
         </div>
-        <div class="cluster-col cluster-downloads" style="text-align:left;"></div>
       </div>
-    `;
+    </section>
 
-    // 2) inject it
-    const panel = document.getElementById('clusterPanel');
-    panel.innerHTML = panelHTML;
-    renderDownloads(id, panel.querySelector('.cluster-downloads'));
+    <!-- Questions -->
+    <section id="questions" class="band">
+      <div class="wrap qa-grid">
+        <div class="section-head">
+          <p class="eyebrow">Research</p>
+          <h2>The questions behind my research</h2>
+        </div>
+        <div class="qa-list">
+          <details class="qa" name="questions" open>
+            <summary>What is dark matter?</summary>
+            <p>Colliding clusters are the closest thing we have to an experiment on dark matter. The gas slams to a halt. The dark matter does not seem to notice. How little it notices tells us what it can and cannot be made of.</p>
+            <div class="card-links"><a href="https://doi.org/10.3847/1538-4365/adb0b6" target="_blank" rel="noopener">Dark matter in 29 colliding clusters</a></div>
+          </details>
+          <details class="qa" name="questions">
+            <summary>How did the first clusters form so quickly?</summary>
+            <p>Clusters take billions of years to assemble, yet some already look finished when the universe was a quarter of its present age. Finding them, and weighing them, tests how fast structure can grow.</p>
+            <div class="card-links"><a href="https://doi.org/10.3847/2041-8213/ae1d80" target="_blank" rel="noopener">Giant arcs around XLSSC 122</a> <a href="https://doi.org/10.3847/1538-4357/ab7bdb" target="_blank" rel="noopener">Weighing SpARCS J1049+56</a></div>
+          </details>
+          <details class="qa" name="questions">
+            <summary>What does a collision do to a cluster?</summary>
+            <p>A merger sends shock waves through the hot gas between the galaxies. They light up in radio waves as enormous arcs called radio relics. Lining those up with the mass tells the story of how the crash unfolded.</p>
+            <div class="card-links"><a href="https://doi.org/10.3847/1538-4357/ac0d00" target="_blank" rel="noopener">Two exemplary mergers</a> <a href="#clusters">See them in the gallery</a></div>
+          </details>
+          <details class="qa" name="questions">
+            <summary>How sharp can the picture get?</summary>
+            <p>Lensing improves with every galaxy a telescope can see. JWST has already changed what is possible, and the Roman and Euclid space telescopes will do it over huge areas of sky. I help make sure their measurements can be trusted.</p>
+            <div class="card-links"><a href="https://doi.org/10.3847/1538-4357/ace1e6" target="_blank" rel="noopener">The first lensing map from JWST</a></div>
+          </details>
+        </div>
+      </div>
+    </section>
 
-    // 3) now scroll the WHOLE #clusterDisplay section so its BOTTOM
-    //    sits at the bottom of the viewport
-    document
-      .getElementById('clusterDisplay')
-      .scrollIntoView({ behavior: 'smooth', block: 'end' });
-  }
+    <!-- Gallery -->
+    <section id="clusters">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Gallery</p>
+          <h2>A gallery of cosmic collisions</h2>
+          <p>Galaxy clusters grow by crashing into each other. Each of these is a collision caught in the act, with my notes on what makes it strange. Pick one.</p>
+        </div>
+        <div class="atlas-controls">
+          <input class="search" id="atlasSearch" type="search" placeholder="Search, e.g. Sausage" aria-label="Search clusters">
+          <div class="chips" role="group" aria-label="Filter clusters">
+            <button class="chip" type="button" data-group="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-group="merging" aria-pressed="false">Collisions</button>
+            <button class="chip" type="button" data-group="distant" aria-pressed="false">Far away</button>
+          </div>
+          <span class="atlas-count" id="atlasCount" aria-live="polite"></span>
+        </div>
+        <div class="atlas-grid" id="atlasGrid"></div>
+        <div class="more-row"><button class="btn" type="button" id="atlasMore" hidden></button></div>
+      </div>
+    </section>
 
-</script>
-<!-- ▸ END FULL <script> BLOCK ◂ -->
+    <dialog class="cluster-dialog" id="clusterDialog" aria-labelledby="clusterDialogTitle">
+      <button class="dialog-close" type="button" aria-label="Close">&times;</button>
+      <div id="clusterDialogContent"></div>
+    </dialog>
 
-  </body>
+    <!-- Explore -->
+    <section id="data" class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Explore</p>
+          <h2> Explore the data.</h2>
+          <p>A lot of the data that I have used in my papers are provided here. Feel free to use them. If something is missing that you are looking for, email me.</p>
+        </div>
+        <div class="tile-grid">
+          <a class="tile wide" href="a3128_roman.html">
+            <img src="images/web/explore_roman.jpg" alt="" loading="lazy" width="1100" height="676">
+            <div class="tile-text">
+              <span class="tile-kind">Zoomable image</span>
+              <h3>Abell 3128 with Roman</h3>
+              <p>Zoom into Roman&rsquo;s view of the cluster and switch the mass map on and off.</p>
+            </div>
+          </a>
+          <a class="tile wide" href="mc2_viewer.html">
+            <img src="images/web/explore_mc2_archive.jpg" alt="" loading="lazy" width="1024" height="640">
+            <div class="tile-text">
+              <span class="tile-kind">Image archive</span>
+              <h3>Zoom into the clusters</h3>
+              <p>Deep colour images of 26 colliding clusters, at full resolution, in your browser.</p>
+            </div>
+          </a>
+          <a class="tile" href="cluster_dashboard.html">
+            <img src="images/web/explore_cluster_explorer.jpg" alt="" loading="lazy" width="880" height="512">
+            <div class="tile-text">
+              <span class="tile-kind">Catalog</span>
+              <h3>Every cluster on the sky</h3>
+              <p>A master catalog from SZ, X-ray, optical and infrared surveys, with plots and a sky viewer.</p>
+            </div>
+          </a>
+          <a class="tile" href="xlssc122.html">
+            <img src="images/web/explore_xlssc122.jpg" alt="" loading="lazy" width="800" height="500">
+            <div class="tile-text">
+              <span class="tile-kind">Data release</span>
+              <h3>XLSSC 122 with JWST</h3>
+              <p>The deep JWST images of a cluster 10 billion years in the past, free to download.</p>
+            </div>
+          </a>
+          <a class="tile" href="http://www.mergingclustercollaboration.org/" target="_blank" rel="noopener">
+            <img src="images/web/explore_mc2_collab.jpg" alt="" loading="lazy" width="800" height="431">
+            <div class="tile-text">
+              <span class="tile-kind">Collaboration</span>
+              <h3>The Merging Cluster Collaboration</h3>
+              <p>The team behind the gallery, studying colliding clusters in every kind of light.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Papers -->
+    <section id="papers">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Papers</p>
+          <h2>For the full details</h2>
+        </div>
+        <div class="pub-controls">
+          <div class="chips" role="group" aria-label="Filter papers">
+            <button class="chip" type="button" data-pubs="selected" aria-pressed="true">Selected</button>
+            <button class="chip" type="button" data-pubs="all" aria-pressed="false">Everything</button>
+          </div>
+          <div class="pub-links">
+            <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0002-4462-0709&amp;sort=date%20desc" target="_blank" rel="noopener">NASA ADS</a>
+            <a href="https://orcid.org/0000-0002-4462-0709" target="_blank" rel="noopener">ORCID</a>
+          </div>
+        </div>
+        <ul class="pub-list" id="pubList"></ul>
+        <div class="more-row"><button class="btn" type="button" id="pubMore" hidden></button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-name">Kyle Finner</div>
+          <div class="muted">IPAC, California Institute of Technology · Pasadena, California</div>
+        </div>
+        <ul class="footer-links">
+          <li><a href="images/KFCV_2024.pdf" target="_blank" rel="noopener">CV</a></li>
+          <li><a href="https://orcid.org/0000-0002-4462-0709" target="_blank" rel="noopener">ORCID</a></li>
+          <li><a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0002-4462-0709&amp;sort=date%20desc" target="_blank" rel="noopener">NASA ADS</a></li>
+          <li><a href="https://github.com/kylefinner" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+      <p class="footer-note">&copy; Kyle Finner</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+</body>
 </html>

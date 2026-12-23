@@ -1,8 +1,8 @@
 SIMPLE  =                    T / This is a FITS file                            
 BITPIX  =                  -32 /                                                
 NAXIS   =                    2 /                                                
-NAXIS1  =                 8000 / Number of pixels along this axis               
-NAXIS2  =                 8000 / Number of pixels along this axis               
+NAXIS1  =                 5000 / Number of pixels along this axis               
+NAXIS2  =                 5000 / Number of pixels along this axis               
 EXTEND  =                    T / This file may contain FITS extensions          
 EQUINOX =   2.000000000000E+03 / Mean equinox                                   
 MJD-OBS =   5.996000000000E+04 / [d] MJD of observation                         
@@ -10,13 +10,13 @@ RADESYS = 'ICRS    '           / Equatorial coordinate system
 CTYPE1  = 'RA---TAN'           / Right ascension, gnomonic projection           
 CUNIT1  = 'deg     '           / Units of coordinate increment and value        
 CRVAL1  =   1.372481734994E+02 / [deg] Coordinate value at reference point      
-CRPIX1  =               6032.0 / Pixel coordinate of reference point            
+CRPIX1  =               4532.0 / Pixel coordinate of reference point            
 CD1_1   =  -4.522297967924E-05 / Linear projection matrix                       
 CD1_2   =   0.000000000000E+00 / Linear projection matrix                       
 CTYPE2  = 'DEC--TAN'           / Declination, gnomonic projection               
 CUNIT2  = 'deg     '           / Units of coordinate increment and value        
 CRVAL2  =   5.154497376732E+01 / [deg] Coordinate value at reference point      
-CRPIX2  =               4149.0 / Pixel coordinate of reference point            
+CRPIX2  =               2649.0 / Pixel coordinate of reference point            
 CD2_1   =   0.000000000000E+00 / Linear projection matrix                       
 CD2_2   =   4.522297967924E-05 / Linear projection matrix                       
 EXPTIME =   4.514400000000E+05 / Maximum equivalent exposure time (s)           
@@ -65,3 +65,4 @@ COMMENT
 COMMENT  Propagated FITS keywords                                               
 COMMENT                                                                         
 COMMENT  Axis-dependent config parameters                                       
+HISTORY Cropped to central 5000x5000 px to match abell746_color.jpg; CRPIX -1500
