@@ -111,6 +111,9 @@ def main():
     OUT.write_text(json.dumps({"orcid": ORCID, "publications": pubs}, indent=2, ensure_ascii=False) + "\n")
     lead = sum(1 for p in pubs if p["author_position"] == 1)
     print(f"\nWrote {OUT.relative_to(ROOT)}: {len(pubs)} papers, {lead} as first author")
+    # keep the plain-HTML copy in index.html, the sitemap and llms.txt in step
+    import build_search_content
+    build_search_content.main()
 
 
 if __name__ == "__main__":

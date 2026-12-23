@@ -1,49 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://kylefinner.github.io/</loc>
-  <lastmod>2024-08-08T07:08:22+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://kylefinner.github.io/index.html</loc>
-  <lastmod>2020-08-08T07:08:22+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://kylefinner.github.io/images/KFCV2024.pdf</loc>
-  <lastmod>2020-08-08T07:08:22+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://kylefinner.github.io/images/bullet-cluster-jwst.jpg</loc>
-  <lastmod>2025-03-15T05:00:43+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://kylefinner.github.io/images/bullet-cluster-jwst-webb.pdf</loc>
-  <lastmod>2025-03-15T05:00:45+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://kylefinner.github.io/mc2_viewer.html</loc>
-  <lastmod>2026-04-07T00:00:00+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-    <loc>https://kylefinner.github.io/</loc>
-    <image:image>
-      <image:loc>https://kylefinner.github.io/images/bullet_jwst.jpg</image:loc>
-      <image:title>James Webb Space Telescope (JWST) image of the bullet cluster</image:title>
-      <image:caption>Deep IR image of the bullet cluster from recent JWST imaging. The image shows strong lensing, intracluster light, and bright cluster galaxies.</image:caption>
-    </image:image>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://kylefinner.github.io/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://kylefinner.github.io/a3128_roman.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://kylefinner.github.io/mc2_viewer.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://kylefinner.github.io/cluster_dashboard/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://kylefinner.github.io/cluster_dashboard/methods.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://kylefinner.github.io/xlssc122.html</loc><lastmod>2025-11-10</lastmod></url>
+  <url><loc>https://kylefinner.github.io/images/KFCV_2024.pdf</loc><lastmod>2025-05-07</lastmod></url>
 </urlset>

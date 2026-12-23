@@ -1,0 +1,47 @@
+# Kyle Finner
+
+> Kyle Finner is an astronomer at Caltech/IPAC in Pasadena, California. He uses gravitational lensing to map the dark matter in galaxy clusters, with images from the Roman Space Telescope, JWST, Hubble and Subaru.
+
+This is his personal website, https://kylefinner.github.io/. It explains gravitational lensing with an interactive demonstration, presents his results, and gives open access to the images and data behind his papers.
+
+## About
+
+- Astronomer at IPAC, California Institute of Technology. He works on galaxy clusters and on preparing the Roman and Euclid space telescopes.
+- Grew up in Whitehorse, Yukon. Played soccer for the UVic Vikes, winning a national championship in 2007, and taught English in Busan, South Korea, before studying physics and astronomy at the University of Victoria and earning a Ph.D. at Yonsei University in Seoul.
+- ORCID: https://orcid.org/0000-0002-4462-0709
+
+## Research
+
+- Dark matter in merging galaxy clusters: weak-lensing mass maps of 29 merging clusters with radio relics, for the Merging Cluster Collaboration (MC2).
+- Abell 3128 with the Roman Space Telescope: a weak-lensing mass map that separates structures at redshifts 0.06, about 0.44 and about 0.6 to 0.8 in a single image.
+- Clusters at cosmic noon: JWST strong lensing by XLSSC 122 at redshift 1.98, and infrared weak lensing of SpARCS J1049+56 at redshift 1.71.
+- Lensing with JWST: the first weak-lensing analysis with JWST (SMACS J0723), and co-author of the JWST strong- and weak-lensing study of the Bullet Cluster.
+
+## Pages
+
+- [Home](https://kylefinner.github.io/): lensing demonstration, results, cluster gallery, data and papers
+- [Abell 3128 with Roman](https://kylefinner.github.io/a3128_roman.html): zoomable Roman image with switchable weak-lensing mass contours
+- [MC2 Image Archive](https://kylefinner.github.io/mc2_viewer.html): zoomable optical colour images of 26 merging galaxy clusters
+- [Cluster Explorer](https://kylefinner.github.io/cluster_dashboard/): a master catalog of galaxy clusters from SZ, X-ray, optical and infrared surveys
+- [XLSSC 122 JWST data release](https://kylefinner.github.io/xlssc122.html): JWST and Hubble images of a galaxy cluster at redshift 1.98
+- [CV](https://kylefinner.github.io/images/KFCV_2024.pdf)
+
+## Data
+
+- [MC2 colour images and WCS headers of merging galaxy clusters](https://doi.org/10.5281/zenodo.25570778): Zenodo dataset
+- [XLSSC 122 JWST Observations](https://doi.org/10.5281/zenodo.16810356): Zenodo dataset
+
+Clusters with notes, papers and data on the homepage: Toothbrush Cluster, Abell 115, Abell 521, Abell 523, Abell 746, Abell 781, Abell 1240, Abell 1300, Abell 1612, Abell 2034, Abell 2061, Abell 2163, Abell 2255, Abell 2345, Abell 2744, Abell 3411, Sausage Cluster, MACS J1149, MACS J1752, PLCK G287, PLCK G108, RXC J1314, ZwCl 0008, ZwCl 1447, ZwCl 1856, ZwCl 2341, SPT2023-5535.
+
+## First-author papers
+
+- [JWST Discovery of Strong Lensing from a Galaxy Cluster at Cosmic Noon: Giant Arcs and a Highly Concentrated Core of XLSSC 122](https://doi.org/10.3847/2041-8213/ae1d80) (Finner et al. · ApJL 994, L35, 2025)
+- [Weak-lensing Characterization of the Dark Matter in 29 Merging Clusters that Exhibit Radio Relics](https://doi.org/10.3847/1538-4365/adb0b6) (Finner et al. · ApJS 277, 28, 2025)
+- [Hubble Space Telescope and Hyper-Suprime-Cam Weak-lensing Study of the Equal-mass Dissociative Merger CIZA J0107.7+5408](https://doi.org/10.3847/1538-4357/ac9fd3) (Finner et al. · ApJ 942, 23, 2023)
+- [Near-IR Weak-lensing (NIRWL) Measurements in the CANDELS Fields. I. Point-spread Function Modeling and Systematics](https://doi.org/10.3847/1538-4357/acfafd) (Finner et al. · ApJ 958, 33, 2023)
+- [The First Weak-lensing Analysis with the James Webb Space Telescope: SMACS J0723.3–7327](https://doi.org/10.3847/1538-4357/ace1e6) (Finner et al. · ApJ 953, 102, 2023)
+- [Exemplary Merging Clusters: Weak-lensing and X-Ray Analysis of the Double Radio Relic, Merging Galaxy Clusters MACS J1752.0+4440 and ZWCL 1856.8+6616](https://doi.org/10.3847/1538-4357/ac0d00) (Finner et al. · ApJ 918, 72, 2021)
+- [Constraining the Mass of the Emerging Galaxy Cluster SpARCS1049+56 at z = 1.71 with Infrared Weak Lensing](https://doi.org/10.3847/1538-4357/ab7bdb) (Finner et al. · ApJ 893, 10, 2020)
+- [MC2: Subaru and Hubble Space Telescope Weak-lensing Analysis of the Double Radio Relic Galaxy Cluster PLCK G287.0+32.9](https://doi.org/10.3847/1538-4357/aa998c) (Finner et al. · ApJ 851, 46, 2017)
+
+The full list of 38 publications is on the homepage and at https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0002-4462-0709

@@ -59,6 +59,14 @@ p { margin: 0 0 1em; }
 
 .muted { color: var(--muted); }
 
+/* Plain-HTML copies of the gallery and paper list, for crawlers and for visitors without
+   JavaScript. With JavaScript the page draws the interactive versions and hides these. */
+.js .no-js-only { display: none; }
+.atlas-static { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 32px; }
+.atlas-static h3 { font-size: 1.15rem; margin-bottom: 0.3rem; }
+.atlas-static p { color: var(--muted); font-size: 0.93rem; margin: 0 0 0.3em; }
+@media (max-width: 700px) { .atlas-static { grid-template-columns: 1fr; } }
+
 /* ── Navigation ─────────────────────────────────────────────── */
 
 .site-nav {
