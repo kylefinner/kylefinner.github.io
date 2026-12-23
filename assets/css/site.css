@@ -509,6 +509,27 @@ dialog.cluster-dialog::backdrop { background: rgba(2, 4, 8, 0.78); backdrop-filt
 .btn[hidden] { display: none; }
 button.btn { font-family: inherit; cursor: pointer; }
 
+/* ── Mentoring ─────────────────────────────────────────────── */
+
+.people { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
+.person { padding: 20px 24px 20px; border-bottom: 1px solid var(--line); border-left: 1px solid var(--line); }
+.person:nth-child(3n + 1) { padding-left: 0; border-left: 0; }
+.person-when { display: block; font-family: var(--serif); color: var(--gold); font-size: 1.05rem; margin-bottom: 6px; }
+.person-when:not(:empty) + h3 { margin-top: 0; }
+.person h3 { font-size: 1.3rem; }
+.person p { color: var(--muted); font-size: 0.92rem; line-height: 1.5; margin: 0.4em 0 0; }
+.person .person-role { color: var(--text); opacity: 0.85; margin-top: 0.2em; }
+.person-links { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+@media (max-width: 900px) {
+  .people { grid-template-columns: repeat(2, 1fr); }
+  .person, .person:nth-child(3n + 1) { padding: 18px 18px 16px; border-left: 1px solid var(--line); }
+  .person:nth-child(odd) { padding-left: 0; border-left: 0; }
+}
+@media (max-width: 520px) {
+  .people { grid-template-columns: 1fr; }
+  .person, .person:nth-child(3n + 1) { padding-left: 0; border-left: 0; }
+}
+
 /* ── Footer ─────────────────────────────────────────────────── */
 
 footer { border-top: 1px solid var(--line); padding: 48px 0 56px; }
