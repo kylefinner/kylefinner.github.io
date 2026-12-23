@@ -519,6 +519,7 @@ button.btn { font-family: inherit; cursor: pointer; }
 .person h3 { font-size: 1.3rem; }
 .person p { color: var(--muted); font-size: 0.92rem; line-height: 1.5; margin: 0.4em 0 0; }
 .person .person-role { color: var(--text); opacity: 0.85; margin-top: 0.2em; }
+.person .person-now { color: var(--gold); font-size: 0.88rem; margin-top: 0.15em; }
 .person-links { display: flex; flex-wrap: wrap; gap: 4px 14px; }
 @media (max-width: 900px) {
   .people { grid-template-columns: repeat(2, 1fr); }
