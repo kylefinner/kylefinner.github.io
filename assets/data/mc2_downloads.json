@@ -1,105 +1,107 @@
 {
-  "source": "local",
+  "source": "zenodo",
+  "record_url": "https://zenodo.org/records/25570778",
+  "doi": "10.5281/zenodo.25570778",
   "clusters": {
     "1rxsj0603": {
-      "color_jpg": "Merging_Clusters/1rxsj0603_color.jpg",
-      "wcs_head": "Merging_Clusters/1rxsj0603.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/1rxsj0603_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/1rxsj0603.head?download=1"
     },
     "abell115": {
-      "color_jpg": "Merging_Clusters/abell115_color.jpg",
-      "wcs_head": "Merging_Clusters/abell115.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell115_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell115.head?download=1"
     },
     "abell1240": {
-      "color_jpg": "Merging_Clusters/abell1240_color.jpg",
-      "wcs_head": "Merging_Clusters/abell1240.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell1240_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell1240.head?download=1"
     },
     "abell1300": {
-      "color_jpg": "Merging_Clusters/abell1300_color.jpg",
-      "wcs_head": "Merging_Clusters/abell1300.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell1300_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell1300.head?download=1"
     },
     "abell1612": {
-      "color_jpg": "Merging_Clusters/abell1612_color.jpg",
-      "wcs_head": "Merging_Clusters/abell1612.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell1612_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell1612.head?download=1"
     },
     "abell2034": {
-      "color_jpg": "Merging_Clusters/abell2034_color.jpg",
-      "wcs_head": "Merging_Clusters/abell2034.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell2034_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell2034.head?download=1"
     },
     "abell2061": {
-      "color_jpg": "Merging_Clusters/abell2061_color.jpg",
-      "wcs_head": "Merging_Clusters/abell2061.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell2061_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell2061.head?download=1"
     },
     "abell2163": {
-      "color_jpg": "Merging_Clusters/abell2163_color.jpg",
-      "wcs_head": "Merging_Clusters/abell2163.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell2163_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell2163.head?download=1"
     },
     "abell2255": {
-      "color_jpg": "Merging_Clusters/abell2255_color.jpg",
-      "wcs_head": "Merging_Clusters/abell2255.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell2255_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell2255.head?download=1"
     },
     "abell2345": {
-      "color_jpg": "Merging_Clusters/abell2345_color.jpg",
-      "wcs_head": "Merging_Clusters/abell2345.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell2345_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell2345.head?download=1"
     },
     "abell2744": {
-      "color_jpg": "Merging_Clusters/abell2744_color.jpg",
-      "wcs_head": "Merging_Clusters/abell2744.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell2744_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell2744.head?download=1"
     },
     "abell3411": {
-      "color_jpg": "Merging_Clusters/abell3411_color.jpg",
-      "wcs_head": "Merging_Clusters/abell3411.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell3411_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell3411.head?download=1"
     },
     "abell521": {
-      "color_jpg": "Merging_Clusters/abell521_color.jpg",
-      "wcs_head": "Merging_Clusters/abell521.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell521_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell521.head?download=1"
     },
     "abell523": {
-      "color_jpg": "Merging_Clusters/abell523_color.jpg",
-      "wcs_head": "Merging_Clusters/abell523.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell523_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell523.head?download=1"
     },
     "abell746": {
-      "color_jpg": "Merging_Clusters/abell746_color.jpg",
-      "wcs_head": "Merging_Clusters/abell746.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell746_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell746.head?download=1"
     },
     "abell781": {
-      "color_jpg": "Merging_Clusters/abell781_color.jpg",
-      "wcs_head": "Merging_Clusters/abell781.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/abell781_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/abell781.head?download=1"
     },
     "cizaj2242": {
-      "color_jpg": "Merging_Clusters/cizaj2242_color.jpg",
-      "wcs_head": "Merging_Clusters/cizaj2242.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/cizaj2242_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/cizaj2242.head?download=1"
     },
     "macsj1149": {
-      "color_jpg": "Merging_Clusters/macsj1149_color.jpg",
-      "wcs_head": "Merging_Clusters/macsj1149.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/macsj1149_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/macsj1149.head?download=1"
     },
     "macsj1752": {
-      "color_jpg": "Merging_Clusters/macsj1752_color.jpg",
-      "wcs_head": "Merging_Clusters/macsj1752.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/macsj1752_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/macsj1752.head?download=1"
     },
     "plckg287": {
-      "color_jpg": "Merging_Clusters/plckg287_color.jpg",
-      "wcs_head": "Merging_Clusters/plckg287.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/plckg287_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/plckg287.head?download=1"
     },
     "rxcj1314": {
-      "color_jpg": "Merging_Clusters/rxcj1314_color.jpg",
-      "wcs_head": "Merging_Clusters/rxcj1314.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/rxcj1314_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/rxcj1314.head?download=1"
     },
     "zwcl0008": {
-      "color_jpg": "Merging_Clusters/zwcl0008_color.jpg",
-      "wcs_head": "Merging_Clusters/zwcl0008.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/zwcl0008_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/zwcl0008.head?download=1"
     },
     "zwcl1447": {
-      "color_jpg": "Merging_Clusters/zwcl1447_color.jpg",
-      "wcs_head": "Merging_Clusters/zwcl1447.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/zwcl1447_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/zwcl1447.head?download=1"
     },
     "zwcl1856": {
-      "color_jpg": "Merging_Clusters/zwcl1856_color.jpg",
-      "wcs_head": "Merging_Clusters/zwcl1856.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/zwcl1856_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/zwcl1856.head?download=1"
     },
     "zwcl2341": {
-      "color_jpg": "Merging_Clusters/zwcl2341_color.jpg",
-      "wcs_head": "Merging_Clusters/zwcl2341.head"
+      "color_jpg": "https://zenodo.org/records/25570778/files/zwcl2341_color.jpg?download=1",
+      "wcs_head": "https://zenodo.org/records/25570778/files/zwcl2341.head?download=1"
     }
   }
 }

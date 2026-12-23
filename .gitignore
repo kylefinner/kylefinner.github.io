@@ -1,0 +1,4 @@
+# The MC2 colour images and WCS headers are served from Zenodo (doi:10.5281/zenodo.25570778),
+# not from the site. See scripts/MC2_ZENODO.md.
+Merging_Clusters/
+.DS_Store
